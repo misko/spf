@@ -1,0 +1,218 @@
+{
+  "source": "../pi_admission_4hz/results, successful trials listed in trial_order.tsv",
+  "method": {
+    "counter": "Process user + system CPU ticks over all threads, sampled from /proc/<pid>/stat.",
+    "sample_span": "First to last valid monitor sample inside the scored window plus drain.",
+    "denominator": "Successful non-warmup estimates with finish timestamps in [first sample, last sample).",
+    "summary": "Median and range over the five per-trial ratios in each mode.",
+    "projection": "Multiply the measured core-ms/pair by the hypothetical pair rate and divide by 1000."
+  },
+  "limits": [
+    "The approximately two-second sampling grid can count partial work at either boundary. These are average process CPU costs, not per-pair CPU measurements.",
+    "Process CPU includes benchmark validation and hashing, runtime helper work, and system CPU charged to the process. It excludes the watchdog, separately scheduled kernel workers, and other host processes.",
+    "The 4 Hz projection holds observed CPU cost per pair constant. Work and contention can change with cadence and receiver lifecycle. It does not measure sustained 4 Hz or latency headroom."
+  ],
+  "target_hz": 4,
+  "affinity_cores": 4,
+  "capacity_core_ms_per_pair_at_target": 1000.0,
+  "modes": {
+    "off": {
+      "core_ms_per_completed_pair": {
+        "median": 902.1311475409836,
+        "min": 871.1475409836065,
+        "max": 908.0327868852459
+      },
+      "process_cpu_cores": {
+        "median": 1.8110420138123358,
+        "min": 1.7468012594730822,
+        "max": 1.821503667056066
+      },
+      "projected_process_cpu_cores_at_target": {
+        "median": 3.6085245901639347,
+        "min": 3.484590163934426,
+        "max": 3.632131147540983
+      },
+      "trials": [
+        {
+          "trial": "trial_01_off",
+          "scored_start_ns": 260485399497646,
+          "scored_drain_end_ns": 260517524098821,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260487032623501,
+          "last_sample_ns": 260517444469183,
+          "sample_span_seconds": 30.411845682,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 5509,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 55.09,
+          "process_cpu_cores": 1.8114651960307158,
+          "core_ms_per_completed_pair": 903.1147540983607
+        },
+        {
+          "trial": "trial_02_off",
+          "scored_start_ns": 260613114458607,
+          "scored_drain_end_ns": 260645238774375,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260614729837378,
+          "last_sample_ns": 260645115659231,
+          "sample_span_seconds": 30.385821853,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 5503,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 55.03,
+          "process_cpu_cores": 1.8110420138123358,
+          "core_ms_per_completed_pair": 902.1311475409836
+        },
+        {
+          "trial": "trial_03_off",
+          "scored_start_ns": 260740865093201,
+          "scored_drain_end_ns": 260772990686063,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260742478421693,
+          "last_sample_ns": 260772886494374,
+          "sample_span_seconds": 30.408072681,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 5490,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 54.9,
+          "process_cpu_cores": 1.8054416199255992,
+          "core_ms_per_completed_pair": 900.0
+        },
+        {
+          "trial": "trial_04_off",
+          "scored_start_ns": 260871063915560,
+          "scored_drain_end_ns": 260903190700664,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260872303909229,
+          "last_sample_ns": 260902725229177,
+          "sample_span_seconds": 30.421319948,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 5314,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 53.14,
+          "process_cpu_cores": 1.7468012594730822,
+          "core_ms_per_completed_pair": 871.1475409836065
+        },
+        {
+          "trial": "trial_05_off",
+          "scored_start_ns": 261001214364856,
+          "scored_drain_end_ns": 261033584127339,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 261002651068877,
+          "last_sample_ns": 261033060011226,
+          "sample_span_seconds": 30.408942349,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 5539,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 55.39,
+          "process_cpu_cores": 1.821503667056066,
+          "core_ms_per_completed_pair": 908.0327868852459
+        }
+      ]
+    },
+    "on": {
+      "core_ms_per_completed_pair": {
+        "median": 1048.8524590163934,
+        "min": 1022.8070175438596,
+        "max": 1061.6393442622953
+      },
+      "process_cpu_cores": {
+        "median": 2.1045910420762275,
+        "min": 2.055715486012556,
+        "max": 2.1288063181142776
+      },
+      "projected_process_cpu_cores_at_target": {
+        "median": 4.195409836065574,
+        "min": 4.091228070175439,
+        "max": 4.246557377049181
+      },
+      "trials": [
+        {
+          "trial": "trial_01_on",
+          "scored_start_ns": 260420174957221,
+          "scored_drain_end_ns": 260452357988615,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 15,
+          "first_sample_ns": 260422208509360,
+          "last_sample_ns": 260450568465004,
+          "sample_span_seconds": 28.359955644,
+          "completed_pairs_in_sample_span": 57,
+          "process_tick_delta": 5830,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 58.3,
+          "process_cpu_cores": 2.055715486012556,
+          "core_ms_per_completed_pair": 1022.8070175438596
+        },
+        {
+          "trial": "trial_02_on",
+          "scored_start_ns": 260548265983969,
+          "scored_drain_end_ns": 260580443591527,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260549880628055,
+          "last_sample_ns": 260580303702651,
+          "sample_span_seconds": 30.423074596,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 6410,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 64.1,
+          "process_cpu_cores": 2.1069533849293394,
+          "core_ms_per_completed_pair": 1050.8196721311474
+        },
+        {
+          "trial": "trial_03_on",
+          "scored_start_ns": 260676238007892,
+          "scored_drain_end_ns": 260708397276718,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260677528142534,
+          "last_sample_ns": 260708041290349,
+          "sample_span_seconds": 30.513147815,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 6302,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 63.02,
+          "process_cpu_cores": 2.065339190243096,
+          "core_ms_per_completed_pair": 1033.1147540983607
+        },
+        {
+          "trial": "trial_04_on",
+          "scored_start_ns": 260803909383071,
+          "scored_drain_end_ns": 260836110708866,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260805317624003,
+          "last_sample_ns": 260835738428117,
+          "sample_span_seconds": 30.420804114,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 6476,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 64.76,
+          "process_cpu_cores": 2.1288063181142776,
+          "core_ms_per_completed_pair": 1061.6393442622953
+        },
+        {
+          "trial": "trial_05_on",
+          "scored_start_ns": 260933635213810,
+          "scored_drain_end_ns": 260965824241172,
+          "scored_pairs_completed": 64,
+          "monitor_samples": 16,
+          "first_sample_ns": 260935199717756,
+          "last_sample_ns": 260965599923174,
+          "sample_span_seconds": 30.400205418,
+          "completed_pairs_in_sample_span": 61,
+          "process_tick_delta": 6398,
+          "clock_ticks_per_second": 100,
+          "process_cpu_seconds": 63.98,
+          "process_cpu_cores": 2.1045910420762275,
+          "core_ms_per_completed_pair": 1048.8524590163934
+        }
+      ]
+    }
+  }
+}

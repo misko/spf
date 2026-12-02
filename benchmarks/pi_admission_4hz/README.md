@@ -1,6 +1,6 @@
 # Pi 5 admission benchmark
 
-The scheduler offered four dual-radio capture opportunities per second. It accepted two pairs per second in both recording modes. All 640 scored estimates missed the 250 ms and 500 ms deadlines. [Results](report.md) · [Protocol](protocol.md) · [Source review](review/source.md)
+The scheduler offered four dual-radio capture opportunities per second. It accepted two pairs per second in both recording modes. All 640 scored estimates missed the 250 ms and 500 ms deadlines. [Results](report.md) · [CPU and USB profile with 4 Hz capacity plan](../pi_4hz_capacity/report.md) · [Protocol](protocol.md) · [Source review](review/source.md)
 
 ## Check the published evidence
 

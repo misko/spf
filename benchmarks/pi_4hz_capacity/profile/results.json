@@ -1,0 +1,2016 @@
+{
+  "frozen_runner_sha256": "0b462d731496dd51f78c3bede85560e74007a1f0965cec033f18347dfba58195",
+  "historical_uninstrumented": {
+    "off": {
+      "destroy": {
+        "max_ms": 156.61,
+        "median_ms": 88.925,
+        "min_ms": 61.898,
+        "n": 320
+      },
+      "legacy_buffer_and_validation": {
+        "max_ms": 39.852,
+        "median_ms": 29.026,
+        "min_ms": 20.996,
+        "n": 320
+      },
+      "metadata": {
+        "max_ms": 4.299,
+        "median_ms": 2.998,
+        "min_ms": 2.869,
+        "n": 320
+      },
+      "pair_acquisition": {
+        "max_ms": 503.868,
+        "median_ms": 442.586,
+        "min_ms": 419.789,
+        "n": 320
+      },
+      "pyadi_rx": {
+        "max_ms": 273.853,
+        "median_ms": 255.059,
+        "min_ms": 244.509,
+        "n": 320
+      },
+      "snapshot_and_phase": {
+        "max_ms": 73.504,
+        "median_ms": 58.053,
+        "min_ms": 53.533,
+        "n": 320
+      }
+    },
+    "on": {
+      "destroy": {
+        "max_ms": 129.168,
+        "median_ms": 89.028,
+        "min_ms": 61.773,
+        "n": 320
+      },
+      "legacy_buffer_and_validation": {
+        "max_ms": 44.521,
+        "median_ms": 29.49,
+        "min_ms": 16.77,
+        "n": 320
+      },
+      "metadata": {
+        "max_ms": 4.841,
+        "median_ms": 3.007,
+        "min_ms": 2.896,
+        "n": 320
+      },
+      "pair_acquisition": {
+        "max_ms": 483.429,
+        "median_ms": 445.29,
+        "min_ms": 424.405,
+        "n": 320
+      },
+      "pyadi_rx": {
+        "max_ms": 268.668,
+        "median_ms": 255.31,
+        "min_ms": 243.233,
+        "n": 320
+      },
+      "snapshot_and_phase": {
+        "max_ms": 62.588,
+        "median_ms": 58.61,
+        "min_ms": 54.131,
+        "n": 320
+      }
+    }
+  },
+  "instrumented": {
+    "off": {
+      "archived_iq": 0,
+      "arithmetic_pair_acquisition_with_native_create_and_destroy_subtracted": {
+        "max_ms": 324.629,
+        "median_ms": 320.691,
+        "min_ms": 305.827,
+        "n": 8
+      },
+      "binding_hashes": {
+        "adi": "f5561fdaf21070d215e46f3d00ffb70e40472824ccf1e78610dbf3842e8cd5bb",
+        "adi.compat": "63d1d735a8ea20649bc4de2419a0c88fa1050ef7cec9a74db7bf49af7b8ff2bb",
+        "adi.rx_tx": "e1e2084c203362c5a52220f4216c7a64385c6ee94ba111aa2d7743678840306e",
+        "iio": "0e7dfa0aa2ddd782c8f01193e24d1d57eb37c5f4c96305de2b8214cb32d9f95d"
+      },
+      "busy": 8,
+      "counts": {
+        "completed": 8,
+        "error": 0,
+        "warmup": 8
+      },
+      "evidence_hashes": {
+        "raw/profile_off.stages.json": "10bfc61a9717e8d7363d35023ca06a9e1e6e72e48976d7fe9b10efd4789a6cb5",
+        "raw/profile_off.usb.tsv": "7e3f04c2f429b1501e13d2f376e25f647d5e94af13227fe70d7fb3562efb19d5",
+        "results/profile_off/frames.jsonl": "72df63360f8e905cfe46086df7bffcd4cc2b270ebe3cb2679782e2aeb6b4d80a",
+        "results/profile_off/summary.json": "d30cb02f95d333e5f1845f65aae7c122f2e1230be0187ac593ad2ac7c4268060"
+      },
+      "host_samples_during_scoring": {
+        "arm_clock_hz": [
+          2400023808,
+          2400023808
+        ],
+        "count": 2,
+        "historical_limit_codes": [
+          "0xe0000"
+        ],
+        "temperatures_c": [
+          52.35,
+          51.8
+        ]
+      },
+      "input_hashes": {
+        "capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+        "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+        "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+        "segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+        "windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+      },
+      "observed_scored_usb_bytes": {
+        "create": 832,
+        "destroy": 336,
+        "metadata": 3664,
+        "refill": 67109600,
+        "scored_capture_total": 67114432
+      },
+      "opportunities": 16,
+      "pair_acquisition": {
+        "max_ms": 465.985,
+        "median_ms": 447.132,
+        "min_ms": 441.142,
+        "n": 8
+      },
+      "payload_urb_submit_to_reap": {
+        "max_ms": 36.052,
+        "median_ms": 33.576,
+        "min_ms": 32.692,
+        "n": 64
+      },
+      "per_receiver": {
+        "last_return": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.417,
+              "median_ms": 0.349,
+              "min_ms": 0.25,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.15,
+              "median_ms": 0.119,
+              "min_ms": 0.097,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 0.402,
+              "median_ms": 0.392,
+              "min_ms": 0.377,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 25.125,
+              "median_ms": 24.835,
+              "min_ms": 24.362,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.295,
+              "median_ms": 0.249,
+              "min_ms": 0.169,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.126,
+              "median_ms": 0.099,
+              "min_ms": 0.081,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 2.648,
+              "median_ms": 2.431,
+              "min_ms": 1.22,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.302,
+              "median_ms": 6.291,
+              "min_ms": 6.283,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 33.415,
+              "median_ms": 32.464,
+              "min_ms": 21.347,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 0.693,
+              "median_ms": 0.632,
+              "min_ms": 0.588,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 29.459,
+              "median_ms": 29.083,
+              "min_ms": 27.435,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 32.249,
+              "median_ms": 32.108,
+              "min_ms": 30.113,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 31.165,
+              "median_ms": 27.783,
+              "min_ms": 26.288,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.792,
+              "median_ms": 0.509,
+              "min_ms": 0.419,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 61.383,
+              "median_ms": 59.762,
+              "min_ms": 58.518,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 28.966,
+              "median_ms": 28.655,
+              "min_ms": 27.049,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 165.238,
+              "median_ms": 162.384,
+              "min_ms": 151.467,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.869,
+              "median_ms": 58.743,
+              "min_ms": 58.482,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 4.911,
+              "median_ms": 4.623,
+              "min_ms": 4.556,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 49.193,
+              "median_ms": 49.076,
+              "min_ms": 48.842,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 109.758,
+              "median_ms": 75.929,
+              "min_ms": 73.086,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 134.638,
+              "median_ms": 133.935,
+              "min_ms": 133.362,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 63.405,
+              "median_ms": 56.883,
+              "min_ms": 55.536,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 261.047,
+              "median_ms": 238.115,
+              "min_ms": 237.508,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.046,
+              "median_ms": 0.04,
+              "min_ms": 0.022,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 67.266,
+              "median_ms": 66.975,
+              "min_ms": 66.888,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 16.884,
+              "median_ms": 16.683,
+              "min_ms": 16.666,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 16.588,
+              "median_ms": 16.505,
+              "min_ms": 14.73,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.229,
+              "median_ms": 0.133,
+              "min_ms": 0.041,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 160.159,
+              "median_ms": 126.333,
+              "min_ms": 123.173,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 110.147,
+              "median_ms": 76.317,
+              "min_ms": 73.445,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.795,
+              "median_ms": 2.754,
+              "min_ms": 2.698,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 28.397,
+              "median_ms": 24.866,
+              "min_ms": 24.359,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 50.137,
+              "median_ms": 49.959,
+              "min_ms": 49.748,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 110.127,
+              "median_ms": 76.296,
+              "min_ms": 73.424,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 151.363,
+              "median_ms": 150.669,
+              "min_ms": 150.098,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.302,
+              "median_ms": 6.292,
+              "min_ms": 6.284,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 33.423,
+              "median_ms": 32.625,
+              "min_ms": 21.433,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 3.042,
+              "median_ms": 3.0,
+              "min_ms": 2.963,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 32.07,
+              "median_ms": 29.186,
+              "min_ms": 28.096,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 232.868,
+              "median_ms": 230.134,
+              "min_ms": 228.741,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 31.29,
+              "median_ms": 27.781,
+              "min_ms": 26.291,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 50.541,
+              "median_ms": 50.269,
+              "min_ms": 49.996,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 264.166,
+              "median_ms": 257.835,
+              "min_ms": 256.826,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 31.682,
+              "median_ms": 28.719,
+              "min_ms": 27.771,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 461.966,
+              "median_ms": 439.217,
+              "min_ms": 438.35,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.868,
+              "median_ms": 58.752,
+              "min_ms": 58.482,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 4.911,
+              "median_ms": 4.624,
+              "min_ms": 4.557,
+              "n": 8
+            }
+          }
+        },
+        "r0": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.646,
+              "median_ms": 0.505,
+              "min_ms": 0.478,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.381,
+              "median_ms": 0.258,
+              "min_ms": 0.203,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.149,
+              "median_ms": 1.465,
+              "min_ms": 1.17,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 24.81,
+              "median_ms": 24.527,
+              "min_ms": 24.516,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.316,
+              "median_ms": 0.302,
+              "min_ms": 0.212,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.341,
+              "median_ms": 0.221,
+              "min_ms": 0.176,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 1.686,
+              "median_ms": 1.575,
+              "min_ms": 1.375,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 5.609,
+              "median_ms": 5.538,
+              "min_ms": 5.532,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 26.842,
+              "median_ms": 26.027,
+              "min_ms": 12.07,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 3.494,
+              "median_ms": 2.548,
+              "min_ms": 2.106,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 28.054,
+              "median_ms": 27.217,
+              "min_ms": 27.132,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 30.221,
+              "median_ms": 29.389,
+              "min_ms": 29.293,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 23.548,
+              "median_ms": 18.364,
+              "min_ms": 16.624,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.825,
+              "median_ms": 0.582,
+              "min_ms": 0.543,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 53.778,
+              "median_ms": 47.762,
+              "min_ms": 45.99,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 27.638,
+              "median_ms": 26.862,
+              "min_ms": 26.797,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 153.524,
+              "median_ms": 146.668,
+              "min_ms": 128.991,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 56.945,
+              "median_ms": 55.858,
+              "min_ms": 55.096,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 8.89,
+              "median_ms": 8.788,
+              "min_ms": 4.51,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 49.381,
+              "median_ms": 49.305,
+              "min_ms": 49.125,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 89.432,
+              "median_ms": 87.919,
+              "min_ms": 71.468,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 137.4,
+              "median_ms": 133.698,
+              "min_ms": 132.942,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 55.157,
+              "median_ms": 45.607,
+              "min_ms": 43.994,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 236.229,
+              "median_ms": 234.621,
+              "min_ms": 200.111,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.045,
+              "median_ms": 0.03,
+              "min_ms": 0.014,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 70.701,
+              "median_ms": 67.199,
+              "min_ms": 67.011,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 18.747,
+              "median_ms": 16.782,
+              "min_ms": 11.646,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 18.544,
+              "median_ms": 16.587,
+              "min_ms": 11.463,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.178,
+              "median_ms": 0.134,
+              "min_ms": 0.036,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 139.937,
+              "median_ms": 138.469,
+              "min_ms": 126.974,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 89.831,
+              "median_ms": 88.324,
+              "min_ms": 71.824,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 4.078,
+              "median_ms": 3.032,
+              "min_ms": 2.821,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 28.209,
+              "median_ms": 24.561,
+              "min_ms": 24.522,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 55.178,
+              "median_ms": 50.158,
+              "min_ms": 49.961,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 89.789,
+              "median_ms": 88.286,
+              "min_ms": 71.796,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 156.192,
+              "median_ms": 150.433,
+              "min_ms": 145.366,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 5.612,
+              "median_ms": 5.553,
+              "min_ms": 5.535,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 26.946,
+              "median_ms": 26.111,
+              "min_ms": 12.067,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 5.441,
+              "median_ms": 4.118,
+              "min_ms": 3.736,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 31.459,
+              "median_ms": 27.238,
+              "min_ms": 27.164,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 239.595,
+              "median_ms": 228.182,
+              "min_ms": 227.362,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 23.653,
+              "median_ms": 18.346,
+              "min_ms": 16.734,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 55.451,
+              "median_ms": 50.507,
+              "min_ms": 50.242,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 263.257,
+              "median_ms": 246.539,
+              "min_ms": 244.317,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 31.045,
+              "median_ms": 26.887,
+              "min_ms": 26.828,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 440.901,
+              "median_ms": 435.871,
+              "min_ms": 400.912,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 56.992,
+              "median_ms": 55.94,
+              "min_ms": 55.148,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 9.127,
+              "median_ms": 8.892,
+              "min_ms": 4.53,
+              "n": 8
+            }
+          }
+        },
+        "r1": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.417,
+              "median_ms": 0.349,
+              "min_ms": 0.25,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.15,
+              "median_ms": 0.119,
+              "min_ms": 0.097,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 0.402,
+              "median_ms": 0.392,
+              "min_ms": 0.377,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 25.125,
+              "median_ms": 24.835,
+              "min_ms": 24.362,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.295,
+              "median_ms": 0.249,
+              "min_ms": 0.169,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.126,
+              "median_ms": 0.099,
+              "min_ms": 0.081,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 2.648,
+              "median_ms": 2.431,
+              "min_ms": 1.22,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.302,
+              "median_ms": 6.291,
+              "min_ms": 6.283,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 33.415,
+              "median_ms": 32.464,
+              "min_ms": 21.347,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 0.693,
+              "median_ms": 0.632,
+              "min_ms": 0.588,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 29.459,
+              "median_ms": 29.083,
+              "min_ms": 27.435,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 32.249,
+              "median_ms": 32.108,
+              "min_ms": 30.113,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 31.165,
+              "median_ms": 27.783,
+              "min_ms": 26.288,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.792,
+              "median_ms": 0.509,
+              "min_ms": 0.419,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 61.383,
+              "median_ms": 59.762,
+              "min_ms": 58.518,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 28.966,
+              "median_ms": 28.655,
+              "min_ms": 27.049,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 165.238,
+              "median_ms": 162.384,
+              "min_ms": 151.467,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.869,
+              "median_ms": 58.743,
+              "min_ms": 58.482,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 4.911,
+              "median_ms": 4.623,
+              "min_ms": 4.556,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 49.193,
+              "median_ms": 49.076,
+              "min_ms": 48.842,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 109.758,
+              "median_ms": 75.929,
+              "min_ms": 73.086,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 134.638,
+              "median_ms": 133.935,
+              "min_ms": 133.362,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 63.405,
+              "median_ms": 56.883,
+              "min_ms": 55.536,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 261.047,
+              "median_ms": 238.115,
+              "min_ms": 237.508,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.046,
+              "median_ms": 0.04,
+              "min_ms": 0.022,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 67.266,
+              "median_ms": 66.975,
+              "min_ms": 66.888,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 16.884,
+              "median_ms": 16.683,
+              "min_ms": 16.666,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 16.588,
+              "median_ms": 16.505,
+              "min_ms": 14.73,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.229,
+              "median_ms": 0.133,
+              "min_ms": 0.041,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 160.159,
+              "median_ms": 126.333,
+              "min_ms": 123.173,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 110.147,
+              "median_ms": 76.317,
+              "min_ms": 73.445,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.795,
+              "median_ms": 2.754,
+              "min_ms": 2.698,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 28.397,
+              "median_ms": 24.866,
+              "min_ms": 24.359,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 50.137,
+              "median_ms": 49.959,
+              "min_ms": 49.748,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 110.127,
+              "median_ms": 76.296,
+              "min_ms": 73.424,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 151.363,
+              "median_ms": 150.669,
+              "min_ms": 150.098,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.302,
+              "median_ms": 6.292,
+              "min_ms": 6.284,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 33.423,
+              "median_ms": 32.625,
+              "min_ms": 21.433,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 3.042,
+              "median_ms": 3.0,
+              "min_ms": 2.963,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 32.07,
+              "median_ms": 29.186,
+              "min_ms": 28.096,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 232.868,
+              "median_ms": 230.134,
+              "min_ms": 228.741,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 31.29,
+              "median_ms": 27.781,
+              "min_ms": 26.291,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 50.541,
+              "median_ms": 50.269,
+              "min_ms": 49.996,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 264.166,
+              "median_ms": 257.835,
+              "min_ms": 256.826,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 31.682,
+              "median_ms": 28.719,
+              "min_ms": 27.771,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 461.966,
+              "median_ms": 439.217,
+              "min_ms": 438.35,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.868,
+              "median_ms": 58.752,
+              "min_ms": 58.482,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 4.911,
+              "median_ms": 4.624,
+              "min_ms": 4.557,
+              "n": 8
+            }
+          }
+        }
+      },
+      "radio_readbacks_unchanged": true,
+      "two_radio_payload_urb_interval_overlap": {
+        "max_ms": 133.589,
+        "median_ms": 129.807,
+        "min_ms": 128.969,
+        "n": 8
+      },
+      "verified_recorded_iq_arrays_including_warmup": 0
+    },
+    "on": {
+      "archived_iq": 79544320,
+      "arithmetic_pair_acquisition_with_native_create_and_destroy_subtracted": {
+        "max_ms": 320.474,
+        "median_ms": 313.4,
+        "min_ms": 304.321,
+        "n": 8
+      },
+      "binding_hashes": {
+        "adi": "f5561fdaf21070d215e46f3d00ffb70e40472824ccf1e78610dbf3842e8cd5bb",
+        "adi.compat": "63d1d735a8ea20649bc4de2419a0c88fa1050ef7cec9a74db7bf49af7b8ff2bb",
+        "adi.rx_tx": "e1e2084c203362c5a52220f4216c7a64385c6ee94ba111aa2d7743678840306e",
+        "iio": "0e7dfa0aa2ddd782c8f01193e24d1d57eb37c5f4c96305de2b8214cb32d9f95d"
+      },
+      "busy": 8,
+      "counts": {
+        "completed": 8,
+        "error": 0,
+        "warmup": 8
+      },
+      "evidence_hashes": {
+        "raw/profile_on.stages.json": "f167a2ae6dd815ce60b896f0c1e1145e934cc449f7ef76ae538423a77d14351e",
+        "raw/profile_on.usb.tsv": "8a556298ffdc0884a595bbf90fa2fa2afd21db6d993345f68a7cf00ec1c9c388",
+        "results/profile_on/frames.jsonl": "a207edab9d91e50369511fba413f65b8297dc231c200816a1982fd66fb83615b",
+        "results/profile_on/summary.json": "10a21c2d44a3aed0ba59db94f509aaa621e3e3c09067b6d0f254a24e3db012be"
+      },
+      "host_samples_during_scoring": {
+        "arm_clock_hz": [
+          2400030464,
+          2400030464
+        ],
+        "count": 2,
+        "historical_limit_codes": [
+          "0xe0000"
+        ],
+        "temperatures_c": [
+          55.65,
+          56.2
+        ]
+      },
+      "input_hashes": {
+        "capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+        "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+        "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+        "segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+        "windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+      },
+      "observed_scored_usb_bytes": {
+        "create": 832,
+        "destroy": 336,
+        "metadata": 3664,
+        "refill": 67109600,
+        "scored_capture_total": 67114432
+      },
+      "opportunities": 16,
+      "pair_acquisition": {
+        "max_ms": 457.946,
+        "median_ms": 446.172,
+        "min_ms": 439.379,
+        "n": 8
+      },
+      "payload_urb_submit_to_reap": {
+        "max_ms": 34.483,
+        "median_ms": 33.301,
+        "min_ms": 32.486,
+        "n": 64
+      },
+      "per_receiver": {
+        "last_return": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.703,
+              "median_ms": 0.41,
+              "min_ms": 0.325,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.445,
+              "median_ms": 0.179,
+              "min_ms": 0.154,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 1.235,
+              "median_ms": 0.361,
+              "min_ms": 0.347,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 23.748,
+              "median_ms": 23.153,
+              "min_ms": 22.736,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.328,
+              "median_ms": 0.263,
+              "min_ms": 0.188,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.376,
+              "median_ms": 0.149,
+              "min_ms": 0.137,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 2.704,
+              "median_ms": 2.582,
+              "min_ms": 1.239,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.147,
+              "median_ms": 6.122,
+              "min_ms": 6.091,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.364,
+              "median_ms": 26.962,
+              "min_ms": 19.047,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 2.289,
+              "median_ms": 0.596,
+              "min_ms": 0.574,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 27.845,
+              "median_ms": 26.903,
+              "min_ms": 25.738,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 30.908,
+              "median_ms": 29.961,
+              "min_ms": 28.955,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 28.679,
+              "median_ms": 27.548,
+              "min_ms": 25.371,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.867,
+              "median_ms": 0.536,
+              "min_ms": 0.518,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 59.017,
+              "median_ms": 57.178,
+              "min_ms": 56.114,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 27.386,
+              "median_ms": 26.538,
+              "min_ms": 25.395,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 161.879,
+              "median_ms": 152.251,
+              "min_ms": 144.34,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 57.986,
+              "median_ms": 57.406,
+              "min_ms": 54.17,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 6.771,
+              "median_ms": 4.864,
+              "min_ms": 4.672,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 51.996,
+              "median_ms": 49.285,
+              "min_ms": 49.059,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 98.757,
+              "median_ms": 88.808,
+              "min_ms": 71.382,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 134.611,
+              "median_ms": 133.712,
+              "min_ms": 133.276,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 56.041,
+              "median_ms": 54.217,
+              "min_ms": 53.251,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 249.458,
+              "median_ms": 240.651,
+              "min_ms": 227.54,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.066,
+              "median_ms": 0.048,
+              "min_ms": 0.021,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 69.847,
+              "median_ms": 67.144,
+              "min_ms": 66.944,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 16.846,
+              "median_ms": 16.694,
+              "min_ms": 15.953,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 16.636,
+              "median_ms": 16.517,
+              "min_ms": 15.692,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.289,
+              "median_ms": 0.189,
+              "min_ms": 0.041,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 149.296,
+              "median_ms": 139.704,
+              "min_ms": 121.875,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 99.109,
+              "median_ms": 89.237,
+              "min_ms": 71.772,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.961,
+              "median_ms": 2.781,
+              "min_ms": 2.713,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 23.74,
+              "median_ms": 23.146,
+              "min_ms": 22.732,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 52.882,
+              "median_ms": 50.153,
+              "min_ms": 49.916,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 99.092,
+              "median_ms": 89.2,
+              "min_ms": 71.745,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 151.397,
+              "median_ms": 150.532,
+              "min_ms": 149.287,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.149,
+              "median_ms": 6.123,
+              "min_ms": 6.092,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.385,
+              "median_ms": 26.981,
+              "min_ms": 19.043,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 3.909,
+              "median_ms": 3.008,
+              "min_ms": 2.944,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 27.843,
+              "median_ms": 26.907,
+              "min_ms": 25.74,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 231.678,
+              "median_ms": 227.726,
+              "min_ms": 226.857,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 28.767,
+              "median_ms": 27.547,
+              "min_ms": 25.37,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 53.148,
+              "median_ms": 50.43,
+              "min_ms": 50.183,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 257.057,
+              "median_ms": 255.283,
+              "min_ms": 254.74,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 27.379,
+              "median_ms": 26.54,
+              "min_ms": 25.395,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 449.902,
+              "median_ms": 441.563,
+              "min_ms": 431.347,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 57.987,
+              "median_ms": 57.406,
+              "min_ms": 54.171,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 6.772,
+              "median_ms": 4.865,
+              "min_ms": 4.674,
+              "n": 8
+            }
+          }
+        },
+        "r0": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.703,
+              "median_ms": 0.518,
+              "min_ms": 0.325,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.445,
+              "median_ms": 0.225,
+              "min_ms": 0.103,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 1.254,
+              "median_ms": 1.22,
+              "min_ms": 1.058,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 22.928,
+              "median_ms": 22.749,
+              "min_ms": 22.682,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.346,
+              "median_ms": 0.328,
+              "min_ms": 0.188,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.376,
+              "median_ms": 0.194,
+              "min_ms": 0.086,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 2.956,
+              "median_ms": 2.634,
+              "min_ms": 1.239,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.256,
+              "median_ms": 6.22,
+              "min_ms": 6.125,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.606,
+              "median_ms": 25.158,
+              "min_ms": 16.853,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 2.457,
+              "median_ms": 2.276,
+              "min_ms": 2.057,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 26.844,
+              "median_ms": 25.707,
+              "min_ms": 25.621,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 29.386,
+              "median_ms": 29.009,
+              "min_ms": 28.791,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 28.289,
+              "median_ms": 27.543,
+              "min_ms": 25.402,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.867,
+              "median_ms": 0.613,
+              "min_ms": 0.607,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 57.685,
+              "median_ms": 56.57,
+              "min_ms": 54.203,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 26.506,
+              "median_ms": 25.367,
+              "min_ms": 25.306,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 160.628,
+              "median_ms": 151.117,
+              "min_ms": 140.111,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 55.394,
+              "median_ms": 54.669,
+              "min_ms": 53.485,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 10.112,
+              "median_ms": 7.066,
+              "min_ms": 4.556,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 49.605,
+              "median_ms": 49.438,
+              "min_ms": 49.238,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 98.757,
+              "median_ms": 82.283,
+              "min_ms": 71.305,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 134.713,
+              "median_ms": 133.967,
+              "min_ms": 133.762,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 54.235,
+              "median_ms": 53.535,
+              "min_ms": 51.247,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 249.466,
+              "median_ms": 237.701,
+              "min_ms": 210.693,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.085,
+              "median_ms": 0.055,
+              "min_ms": 0.021,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 67.813,
+              "median_ms": 67.363,
+              "min_ms": 67.153,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 16.78,
+              "median_ms": 16.706,
+              "min_ms": 16.672,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 16.614,
+              "median_ms": 16.532,
+              "min_ms": 16.489,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.54,
+              "median_ms": 0.246,
+              "min_ms": 0.041,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 149.296,
+              "median_ms": 133.022,
+              "min_ms": 121.825,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 99.109,
+              "median_ms": 82.653,
+              "min_ms": 71.646,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.961,
+              "median_ms": 2.834,
+              "min_ms": 2.734,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 22.933,
+              "median_ms": 22.752,
+              "min_ms": 22.679,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 50.539,
+              "median_ms": 50.277,
+              "min_ms": 50.175,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 99.092,
+              "median_ms": 82.619,
+              "min_ms": 71.614,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 151.458,
+              "median_ms": 150.776,
+              "min_ms": 150.49,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.257,
+              "median_ms": 6.222,
+              "min_ms": 6.126,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.589,
+              "median_ms": 25.17,
+              "min_ms": 16.85,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 4.134,
+              "median_ms": 3.934,
+              "min_ms": 3.752,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 26.851,
+              "median_ms": 25.731,
+              "min_ms": 25.669,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 228.438,
+              "median_ms": 227.29,
+              "min_ms": 226.857,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 28.277,
+              "median_ms": 27.586,
+              "min_ms": 25.394,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 51.092,
+              "median_ms": 50.585,
+              "min_ms": 50.46,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 255.753,
+              "median_ms": 254.769,
+              "min_ms": 253.27,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 26.513,
+              "median_ms": 25.389,
+              "min_ms": 25.332,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 450.784,
+              "median_ms": 438.997,
+              "min_ms": 411.871,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 55.403,
+              "median_ms": 54.671,
+              "min_ms": 53.485,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 10.125,
+              "median_ms": 7.074,
+              "min_ms": 4.557,
+              "n": 8
+            }
+          }
+        },
+        "r1": {
+          "cpu": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 0.47,
+              "median_ms": 0.399,
+              "min_ms": 0.261,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 0.235,
+              "median_ms": 0.172,
+              "min_ms": 0.079,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 0.39,
+              "median_ms": 0.356,
+              "min_ms": 0.323,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 23.748,
+              "median_ms": 23.184,
+              "min_ms": 23.091,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 0.284,
+              "median_ms": 0.263,
+              "min_ms": 0.192,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 0.198,
+              "median_ms": 0.146,
+              "min_ms": 0.069,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 2.794,
+              "median_ms": 2.582,
+              "min_ms": 1.221,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.248,
+              "median_ms": 6.123,
+              "min_ms": 6.091,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.364,
+              "median_ms": 26.688,
+              "min_ms": 18.842,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 0.648,
+              "median_ms": 0.591,
+              "min_ms": 0.556,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 28.158,
+              "median_ms": 27.01,
+              "min_ms": 26.573,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 30.908,
+              "median_ms": 30.198,
+              "min_ms": 29.6,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 29.037,
+              "median_ms": 27.548,
+              "min_ms": 25.371,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 0.825,
+              "median_ms": 0.536,
+              "min_ms": 0.518,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 59.407,
+              "median_ms": 57.556,
+              "min_ms": 56.287,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 27.707,
+              "median_ms": 26.574,
+              "min_ms": 26.226,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 161.879,
+              "median_ms": 157.08,
+              "min_ms": 145.412,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.663,
+              "median_ms": 57.853,
+              "min_ms": 57.328,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 11.667,
+              "median_ms": 6.738,
+              "min_ms": 4.672,
+              "n": 8
+            }
+          },
+          "usb": {
+            "create_first_bulk_reply_submit_to_reap": {
+              "max_ms": 51.996,
+              "median_ms": 49.285,
+              "min_ms": 49.059,
+              "n": 8
+            },
+            "destroy_final_control_submit_to_reap": {
+              "max_ms": 92.484,
+              "median_ms": 82.784,
+              "min_ms": 71.382,
+              "n": 8
+            },
+            "first_payload_submit_to_last_reap": {
+              "max_ms": 134.611,
+              "median_ms": 133.502,
+              "min_ms": 133.276,
+              "n": 8
+            },
+            "last_payload_reap_to_pyadi_return": {
+              "max_ms": 56.096,
+              "median_ms": 54.635,
+              "min_ms": 53.251,
+              "n": 8
+            },
+            "last_payload_reap_to_receiver_return": {
+              "max_ms": 249.458,
+              "median_ms": 235.587,
+              "min_ms": 227.54,
+              "n": 8
+            },
+            "last_payload_reap_to_refill_return": {
+              "max_ms": 0.066,
+              "median_ms": 0.044,
+              "min_ms": 0.017,
+              "n": 8
+            },
+            "receiver_enter_to_first_payload_submit": {
+              "max_ms": 70.185,
+              "median_ms": 67.112,
+              "min_ms": 66.944,
+              "n": 8
+            },
+            "refill_enter_to_first_payload_submit": {
+              "max_ms": 16.846,
+              "median_ms": 16.71,
+              "min_ms": 15.317,
+              "n": 8
+            },
+            "refill_first_bulk_reply_submit_to_reap": {
+              "max_ms": 16.636,
+              "median_ms": 16.515,
+              "min_ms": 15.133,
+              "n": 8
+            },
+            "total_payload_reap_to_next_submit_gap": {
+              "max_ms": 0.289,
+              "median_ms": 0.189,
+              "min_ms": 0.044,
+              "n": 8
+            }
+          },
+          "wall": {
+            "buffer_lifecycle_create_and_destroy": {
+              "max_ms": 142.815,
+              "median_ms": 134.363,
+              "min_ms": 121.875,
+              "n": 8
+            },
+            "destroy": {
+              "max_ms": 92.884,
+              "median_ms": 83.16,
+              "min_ms": 71.772,
+              "n": 8
+            },
+            "iio_channel_attr_read": {
+              "max_ms": 2.798,
+              "median_ms": 2.766,
+              "min_ms": 2.713,
+              "n": 8
+            },
+            "iio_channel_read": {
+              "max_ms": 23.74,
+              "median_ms": 23.178,
+              "min_ms": 23.085,
+              "n": 8
+            },
+            "iio_create": {
+              "max_ms": 52.882,
+              "median_ms": 50.521,
+              "min_ms": 49.916,
+              "n": 8
+            },
+            "iio_destroy": {
+              "max_ms": 92.859,
+              "median_ms": 83.14,
+              "min_ms": 71.745,
+              "n": 8
+            },
+            "iio_refill": {
+              "max_ms": 151.397,
+              "median_ms": 150.266,
+              "min_ms": 148.706,
+              "n": 8
+            },
+            "iq_hash_and_return": {
+              "max_ms": 6.249,
+              "median_ms": 6.124,
+              "min_ms": 6.092,
+              "n": 8
+            },
+            "legacy_buffer_conversion_and_power": {
+              "max_ms": 32.385,
+              "median_ms": 26.683,
+              "min_ms": 18.84,
+              "n": 8
+            },
+            "metadata": {
+              "max_ms": 3.047,
+              "median_ms": 3.008,
+              "min_ms": 2.944,
+              "n": 8
+            },
+            "post_refill_extraction": {
+              "max_ms": 28.154,
+              "median_ms": 27.011,
+              "min_ms": 26.598,
+              "n": 8
+            },
+            "pyadi_buffered": {
+              "max_ms": 232.045,
+              "median_ms": 227.726,
+              "min_ms": 227.133,
+              "n": 8
+            },
+            "pyadi_complex_reconstruction": {
+              "max_ms": 29.035,
+              "median_ms": 27.547,
+              "min_ms": 25.37,
+              "n": 8
+            },
+            "pyadi_init_channels": {
+              "max_ms": 53.436,
+              "median_ms": 50.792,
+              "min_ms": 50.183,
+              "n": 8
+            },
+            "pyadi_rx": {
+              "max_ms": 259.397,
+              "median_ms": 255.852,
+              "min_ms": 254.767,
+              "n": 8
+            },
+            "python_channel_read": {
+              "max_ms": 27.701,
+              "median_ms": 26.571,
+              "min_ms": 26.249,
+              "n": 8
+            },
+            "receiver_capture": {
+              "max_ms": 449.902,
+              "median_ms": 436.559,
+              "min_ms": 431.347,
+              "n": 8
+            },
+            "snapshot_and_phase": {
+              "max_ms": 58.668,
+              "median_ms": 57.853,
+              "min_ms": 57.329,
+              "n": 8
+            },
+            "validation": {
+              "max_ms": 11.655,
+              "median_ms": 6.739,
+              "min_ms": 4.674,
+              "n": 8
+            }
+          }
+        }
+      },
+      "radio_readbacks_unchanged": true,
+      "two_radio_payload_urb_interval_overlap": {
+        "max_ms": 131.227,
+        "median_ms": 129.83,
+        "min_ms": 127.677,
+        "n": 8
+      },
+      "verified_recorded_iq_arrays_including_warmup": 32
+    }
+  },
+  "usb_observer_sha256": "cc4532d419f40637c3d191a30c1e4c76e5a837f25583ceb4293b6efbfc6e4c4c"
+}
