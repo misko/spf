@@ -764,7 +764,7 @@ def get_avg_phase_fast(signal_matrix):
     ).reshape(-1)
 
 
-@njit
+@njit(nogil=True)
 def get_avg_phase_fast2(signal_matrix):
     pd = get_phase_diff(signal_matrix)
 

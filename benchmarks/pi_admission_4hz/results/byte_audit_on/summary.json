@@ -1,0 +1,333 @@
+{
+  "counts": {
+    "warmup": 8,
+    "completed": 8,
+    "error": 0
+  },
+  "forwards": 16,
+  "opportunity_hz": 4.0,
+  "measured_window_seconds": 4.0,
+  "accepted_captures_per_window_second": 2.0,
+  "processed_pairs_per_window_second": 2.0,
+  "estimates_within_window": 7,
+  "estimates_after_window": 1,
+  "capture_completion_hz": 1.991505270683994,
+  "bearing_completion_hz": 1.9926736983046807,
+  "bearing_gaps_over_period": 7,
+  "pending_capacity": 1,
+  "processing_capacity": 1,
+  "overlap_archive": true,
+  "measured_max_ready_wait_ns": 250000000,
+  "audit_features": true,
+  "pair_poll_ms": 2.0,
+  "measured_window": {
+    "epoch": "measured",
+    "start_ns": 260352051185962,
+    "end_ns": 260356051185962,
+    "clock_closed_ns": 260356056034926,
+    "drained_ns": 260356234841862,
+    "drain_ns": 183655900,
+    "opportunity_count": 16,
+    "admitted": 8,
+    "busy": 8,
+    "expired": 0,
+    "expired_ready": 0,
+    "claimed": 8,
+    "completed": 8,
+    "receiver_calls": [
+      8,
+      8
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null
+  },
+  "capture_timeout_ns": 8000000000,
+  "drain_timeout_ns": 12000000000,
+  "samples_per_channel": 524288,
+  "timing": {
+    "acquisition_ms": {
+      "min": 438.943528,
+      "p50": 449.004765,
+      "p95": 463.7276667,
+      "p99": 466.49829414,
+      "max": 467.190951
+    },
+    "capture_wait_ms": {
+      "min": 250.766365,
+      "p50": 278.82985299999996,
+      "p95": 389.3525391999999,
+      "p99": 429.00466303999997,
+      "max": 438.917694
+    },
+    "capture_ready_to_render_ms": {
+      "min": 2.216298,
+      "p50": 2.227779,
+      "p95": 2.4130512499999996,
+      "p99": 2.44747025,
+      "max": 2.456075
+    },
+    "render_record_ms": {
+      "min": 184.12379,
+      "p50": 191.310118,
+      "p95": 193.58815685,
+      "p99": 193.93883137,
+      "max": 194.0265
+    },
+    "claim_to_bearing_ms": {
+      "min": 217.840513,
+      "p50": 227.05683249999998,
+      "p95": 231.0472809,
+      "p99": 231.05628738,
+      "max": 231.058539
+    },
+    "capture_ready_to_claim_ms": {
+      "min": 0.031815,
+      "p50": 0.0344625,
+      "p95": 0.03760375,
+      "p99": 0.03803915,
+      "max": 0.038148
+    },
+    "render_to_pair_ready_ms": {
+      "min": 134.018984,
+      "p50": 134.29565100000002,
+      "p95": 144.2527805,
+      "p99": 144.9318225,
+      "max": 145.101583
+    },
+    "render_to_bearing_ms": {
+      "min": 215.628512,
+      "p50": 224.814507,
+      "p95": 228.8548802,
+      "p99": 228.86436884,
+      "max": 228.866741
+    },
+    "dispatch_to_archive_done_ms": {
+      "min": 630.646229,
+      "p50": 644.099737,
+      "p95": 655.4528894499999,
+      "p99": 657.10471389,
+      "max": 657.51767
+    },
+    "archive_join_wait_ms": {
+      "min": 0.046352,
+      "p50": 0.047574500000000006,
+      "p95": 0.0488134,
+      "p99": 0.049036279999999995,
+      "max": 0.049092
+    },
+    "nn_archive_overlap_ms": {
+      "min": 41.927246,
+      "p50": 51.672039,
+      "p95": 57.3943104,
+      "p99": 57.66165888,
+      "max": 57.728496
+    },
+    "wrapper_ms": {
+      "min": 78.005803,
+      "p50": 82.778075,
+      "p95": 88.06766265,
+      "p99": 88.23741013,
+      "max": 88.279847
+    },
+    "pf_update_estimate_ms": {
+      "min": 2.790483,
+      "p50": 2.9759095,
+      "p95": 5.7469312,
+      "p99": 5.794499839999999,
+      "max": 5.806392
+    },
+    "elapsed_ms": {
+      "min": 666.714176,
+      "p50": 674.0881525,
+      "p95": 692.2415282,
+      "p99": 696.44902324,
+      "max": 697.500897
+    },
+    "schedule_to_bearing_ms": {
+      "min": 670.160548,
+      "p50": 678.7537045,
+      "p95": 697.0928139,
+      "p99": 701.29585638,
+      "max": 702.346617
+    },
+    "refill_skew_ms": {
+      "min": 2.525557,
+      "p50": 5.9242995,
+      "p95": 8.6491111,
+      "p99": 8.684344620000001,
+      "max": 8.693153
+    },
+    "oldest_host_refill_to_bearing_ms": {
+      "min": 405.072472,
+      "p50": 417.37982999999997,
+      "p95": 436.2914644,
+      "p99": 440.77354648,
+      "max": 441.894067
+    },
+    "dispatch_delay_ms": {
+      "min": 0.155814,
+      "p50": 4.850272,
+      "p95": 4.8600543499999995,
+      "p99": 4.86130847,
+      "max": 4.861622
+    },
+    "overlapped_service_ms": {
+      "min": 438.943528,
+      "p50": 449.004765,
+      "p95": 463.7276667,
+      "p99": 466.49829414,
+      "max": 467.190951
+    },
+    "capture_completion_gap_ms": {
+      "min": 481.63857,
+      "p50": 500.615896,
+      "p95": 519.0355771,
+      "p99": 522.11587222,
+      "max": 522.885946
+    },
+    "bearing_completion_gap_ms": {
+      "min": 469.20573,
+      "p50": 504.005213,
+      "p95": 524.4616204,
+      "p99": 527.4370088799999,
+      "max": 528.180856
+    }
+  },
+  "deadline_met": 0,
+  "late_by_period_at_dispatch": 0,
+  "estimated_transport_iq_bytes": 67108864,
+  "hardware_sample_timing_valid": false,
+  "hardware_sample_drops": null,
+  "unique_iq_pairs": 8,
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "nice": 19,
+  "numba_threads": 2,
+  "numba_threading_layer": "omp",
+  "aten_cpu_capability_environment": null,
+  "torch_cpu_capability": "DEFAULT",
+  "peak_rss_kib": 956080,
+  "pf": {
+    "particles": 32768,
+    "seed": 0,
+    "dt_per_accepted_observation": 1.0,
+    "noise_std": [
+      0.075,
+      0.001
+    ],
+    "timing": "performance only, no physical time calibration",
+    "trajectory_steps": 16
+  },
+  "queue": {
+    "transport": "thread",
+    "class": "queue_adapter.InProcessQueue",
+    "implementation": "queue.Queue",
+    "process_id": 54089,
+    "queue_owner_pid": 54089
+  },
+  "radio_readback_verified": true,
+  "host_start": {
+    "temperature_c": 47.95,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      0.63720703125,
+      0.787109375,
+      0.58203125
+    ]
+  },
+  "host_end": {
+    "temperature_c": 53.45,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      1.00244140625,
+      0.85498046875,
+      0.6103515625
+    ]
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "resolved_spf_init": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/promoted/spf/__init__.py",
+  "verified_input_sha256": {
+    "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+    "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+    "segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+    "windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+  },
+  "archive": {
+    "verified_iq_arrays": 32,
+    "geometry": [
+      {
+        "shape": [
+          24,
+          2,
+          524288
+        ],
+        "chunks": [
+          1,
+          2,
+          262144
+        ],
+        "dtype": "<c8",
+        "compressor": {
+          "id": "blosc",
+          "cname": "zstd",
+          "clevel": 1,
+          "shuffle": 2,
+          "blocksize": 0
+        }
+      },
+      {
+        "shape": [
+          24,
+          2,
+          524288
+        ],
+        "chunks": [
+          1,
+          2,
+          262144
+        ],
+        "dtype": "<c8",
+        "compressor": {
+          "id": "blosc",
+          "cname": "zstd",
+          "clevel": 1,
+          "shuffle": 2,
+          "blocksize": 0
+        }
+      }
+    ],
+    "logical_bytes": 137438953472,
+    "allocated_bytes": 78856192,
+    "capacity_per_receiver": 24,
+    "written_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "unwritten_tail_timestamp_fill_verified": true,
+    "size_policy": "Retain initial Zarr shape and LMDB allocation without explicit resize"
+  },
+  "verified_recorded_iq_arrays": 32,
+  "recorded_and_verified": true
+}

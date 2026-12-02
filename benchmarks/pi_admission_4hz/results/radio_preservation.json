@@ -1,0 +1,6 @@
+{
+  "identities_match": true,
+  "observed_rf_state_matches": true,
+  "phase_register_read": false,
+  "kernel_buffer_count_read": false
+}

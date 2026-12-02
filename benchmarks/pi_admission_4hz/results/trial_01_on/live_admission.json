@@ -1,0 +1,19 @@
+{
+  "paired_compatible": true,
+  "mismatches": {},
+  "incompatible_antenna_counts": [],
+  "phase_register_read_back": false,
+  "kernel_buffer_count_read_back": false,
+  "libiio_version": [
+    0,
+    24,
+    "v0.24"
+  ],
+  "libiio_metadata_buffer_available": false,
+  "capture_api": "ordinary PyADI receive with a fresh legacy buffer per admitted pair",
+  "opportunity_period_ns": 250000000,
+  "pinned_usb_bindings": {
+    "1040007c4a94000211000b009186843ef2": "usb:1.8.5",
+    "104000bac4950008230026001b440a003a": "usb:3.4.5"
+  }
+}

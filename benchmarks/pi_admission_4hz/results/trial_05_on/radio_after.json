@@ -1,0 +1,250 @@
+[
+  {
+    "identity": {
+      "uri": "usb:1.8.5",
+      "serial": "1040007c4a94000211000b009186843ef2",
+      "firmware": "v0.63-plutoplus-spf-continuous-fast-scan",
+      "context_attrs": {
+        "hw_model": "Analog Devices PlutoSDR Rev.C (Z7010-AD9361)",
+        "hw_model_variant": "1",
+        "hw_serial": "1040007c4a94000211000b009186843ef2",
+        "fw_version": "v0.63-plutoplus-spf-continuous-fast-scan",
+        "ad9361-phy,xo_correction": "40000000",
+        "ad9361-phy,model": "ad9361",
+        "local,kernel": "5.15.0-counter-rx-v1+",
+        "uri": "usb:1.8.5",
+        "iio,iiod-rw-cpu-affinity": "1",
+        "iio,buffer-counter-metadata": "1",
+        "iio,buffer-counter-metadata-profile": "ad9361:1r1t:rx0:manual:decimation1:spfc1",
+        "iio,buffer-counter-metadata-topology-supported": "1",
+        "iio,buffer-metadata-legacy-agc": "1",
+        "iio,buffer-metadata": "3",
+        "iio,buffer-metadata-layouts": "00000003:1:4:2,0000000c:1:4:2,0000000f:2:8:1",
+        "iio,buffer-ddr-burst": "1",
+        "iio,buffer-ddr-burst-max-iq-bytes": "200000000",
+        "iio,buffer-ddr-burst-reserve-bytes": "134217728",
+        "iio,buffer-ddr-ring": "1",
+        "iio,buffer-ddr-ring-max-iq-bytes": "200000000",
+        "iio,buffer-ddr-ring-modes": "finite,continuous",
+        "iio,buffer-metadata-status": "1",
+        "iio,buffer-metadata-timing-log": "1",
+        "iio,buffer-metadata-drain": "1",
+        "iio,buffer-direct-async": "1",
+        "iio,buffer-direct-async-max-frames": "8192",
+        "iio,buffer-direct-async-exact-kernel-queue": "1",
+        "iio,buffer-direct-async-ring": "1",
+        "iio,buffer-direct-async-overrun-policies": "drop-backlog,preserve-backlog",
+        "iio,buffer-direct-async-default-overrun-policy": "drop-backlog",
+        "iio,adaptive-scan": "1",
+        "iio,adaptive-scan-protocol": "1",
+        "iio,adaptive-scan-rates-hz": "2500000,10000000,15000000,20000000,30000000",
+        "iio,adaptive-scan-runtime-rates": "2",
+        "usb,idVendor": "0456",
+        "usb,idProduct": "b673",
+        "usb,release": "2.0",
+        "usb,vendor": "Analog Devices Inc.",
+        "usb,product": "PlutoSDR+ with timestamp support",
+        "usb,serial": "1040007c4a94000211000b009186843ef2",
+        "usb,libusb": "1.0.26.11724"
+      },
+      "initial_local_scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "adc_scan_channels": [
+        [
+          "voltage0",
+          0,
+          16,
+          true
+        ],
+        [
+          "voltage1",
+          1,
+          16,
+          true
+        ],
+        [
+          "voltage2",
+          2,
+          16,
+          true
+        ],
+        [
+          "voltage3",
+          3,
+          16,
+          true
+        ]
+      ]
+    },
+    "state": {
+      "fir": "0",
+      "sample_rate": "30720000",
+      "sample_rate1": "30720000",
+      "bandwidth": "18000000",
+      "bandwidth1": "18000000",
+      "lo": "2400000000",
+      "rx_powerdown": "0",
+      "phase_inversion_debug_attr": "0",
+      "dual_rx_debug_attr": "1",
+      "mode0": "slow_attack",
+      "mode1": "slow_attack",
+      "gain0": "71.000000 dB",
+      "gain1": "60.000000 dB",
+      "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+      "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+      "tx": {
+        "lo": "2450000000",
+        "powerdown": "0",
+        "gains": [
+          "-80.000000 dB",
+          "-80.000000 dB"
+        ],
+        "dds_raw": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "mismatches": {},
+    "final_local_scan_mask": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "identity": {
+      "uri": "usb:3.4.5",
+      "serial": "104000bac4950008230026001b440a003a",
+      "firmware": "v0.59-plutoplus-spf-dual-rx-counter-fix",
+      "context_attrs": {
+        "hw_model": "Analog Devices PlutoSDR Rev.C (Z7010-AD9361)",
+        "hw_model_variant": "1",
+        "hw_serial": "104000bac4950008230026001b440a003a",
+        "fw_version": "v0.59-plutoplus-spf-dual-rx-counter-fix",
+        "ad9361-phy,xo_correction": "40000000",
+        "ad9361-phy,model": "ad9361",
+        "local,kernel": "5.15.0-counter-rx-v1",
+        "uri": "usb:3.4.5",
+        "iio,iiod-rw-cpu-affinity": "1",
+        "iio,buffer-counter-metadata": "1",
+        "iio,buffer-counter-metadata-profile": "ad9361:1r1t:rx0:manual:decimation1:spfc1",
+        "iio,buffer-counter-metadata-topology-supported": "1",
+        "iio,buffer-metadata-legacy-agc": "1",
+        "iio,buffer-metadata": "3",
+        "iio,buffer-metadata-layouts": "00000003:1:4:2,0000000c:1:4:2,0000000f:2:8:1",
+        "iio,buffer-ddr-burst": "1",
+        "iio,buffer-ddr-burst-max-iq-bytes": "200000000",
+        "iio,buffer-ddr-burst-reserve-bytes": "134217728",
+        "iio,buffer-ddr-ring": "1",
+        "iio,buffer-ddr-ring-max-iq-bytes": "200000000",
+        "iio,buffer-ddr-ring-modes": "finite,continuous",
+        "iio,buffer-metadata-status": "1",
+        "iio,buffer-metadata-timing-log": "1",
+        "iio,buffer-metadata-drain": "1",
+        "iio,buffer-direct-async": "1",
+        "iio,buffer-direct-async-max-frames": "8192",
+        "iio,buffer-direct-async-exact-kernel-queue": "1",
+        "iio,buffer-direct-async-ring": "1",
+        "iio,buffer-direct-async-overrun-policies": "drop-backlog,preserve-backlog",
+        "iio,buffer-direct-async-default-overrun-policy": "drop-backlog",
+        "iio,adaptive-scan": "1",
+        "iio,adaptive-scan-protocol": "1",
+        "iio,adaptive-scan-rates-hz": "2500000,10000000,15000000,20000000,30000000",
+        "iio,adaptive-scan-runtime-rates": "2",
+        "usb,idVendor": "0456",
+        "usb,idProduct": "b673",
+        "usb,release": "2.0",
+        "usb,vendor": "Analog Devices Inc.",
+        "usb,product": "PlutoSDR+ with timestamp support",
+        "usb,serial": "104000bac4950008230026001b440a003a",
+        "usb,libusb": "1.0.26.11724"
+      },
+      "initial_local_scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "adc_scan_channels": [
+        [
+          "voltage0",
+          0,
+          16,
+          true
+        ],
+        [
+          "voltage1",
+          1,
+          16,
+          true
+        ],
+        [
+          "voltage2",
+          2,
+          16,
+          true
+        ],
+        [
+          "voltage3",
+          3,
+          16,
+          true
+        ]
+      ]
+    },
+    "state": {
+      "fir": "0",
+      "sample_rate": "30720000",
+      "sample_rate1": "30720000",
+      "bandwidth": "18000000",
+      "bandwidth1": "18000000",
+      "lo": "2400000000",
+      "rx_powerdown": "0",
+      "phase_inversion_debug_attr": "0",
+      "dual_rx_debug_attr": "1",
+      "mode0": "slow_attack",
+      "mode1": "slow_attack",
+      "gain0": "71.000000 dB",
+      "gain1": "71.000000 dB",
+      "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+      "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+      "tx": {
+        "lo": "2450000000",
+        "powerdown": "0",
+        "gains": [
+          "-80.000000 dB",
+          "-80.000000 dB"
+        ],
+        "dds_raw": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "mismatches": {},
+    "final_local_scan_mask": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+]

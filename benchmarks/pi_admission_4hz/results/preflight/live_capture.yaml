@@ -1,0 +1,71 @@
+benchmark-heading-deg: 0
+boundary: auto
+calibration-frames: 800
+collector:
+  benchmark-geometry-source: inherited frozen model geometry and zero heading
+  capture-profile: benchmark_iio_existing_settings
+  kernel-buffer-count-programmed: false
+  row-selection: use summary archive.written_frames for populated rows
+  seconds-per-sample-meaning: nominal admission opportunity period
+  type: rover
+  version: '3.1'
+data-version: 7
+distance-finder:
+  echo: 3
+  trigger: 2
+drone-uri: serial
+dry-run: false
+emitter:
+  signal: digital
+  type: o4
+n-records-per-receiver: 136
+n-thetas: 65
+receivers:
+- antenna-spacing-m: 0.043
+  array-type: linear
+  bandwidth: 18000000
+  buffer-size: 524288
+  f-carrier: 2400000000
+  f-intermediate: 100000
+  f-sampling: 30720000
+  filter_fir_en: 0
+  firmware-version: v0.63-plutoplus-spf-continuous-fast-scan
+  hardware-serial: 1040007c4a94000211000b009186843ef2
+  nelements: 2
+  receiver-uri: pluto://usb:1.8.5
+  rx-buffers: 4
+  rx-gain-modes:
+  - slow_attack
+  - slow_attack
+  rx-gains:
+  - 71.0
+  - 59.0
+  rx-transport: iio
+  theta-in-pis: 0
+- antenna-spacing-m: 0.043
+  array-type: linear
+  bandwidth: 18000000
+  buffer-size: 524288
+  f-carrier: 2400000000
+  f-intermediate: 100000
+  f-sampling: 30720000
+  filter_fir_en: 0
+  firmware-version: v0.59-plutoplus-spf-dual-rx-counter-fix
+  hardware-serial: 104000bac4950008230026001b440a003a
+  nelements: 2
+  receiver-uri: pluto://usb:3.4.5
+  rx-buffers: 4
+  rx-gain-modes:
+  - slow_attack
+  - slow_attack
+  rx-gains:
+  - 71.0
+  - 71.0
+  rx-transport: iio
+  theta-in-pis: 0.5
+rest-offset-m:
+- -1.0
+- 1.0
+routine: bounce
+seconds-per-sample: 0.25
+width: 4000

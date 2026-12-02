@@ -1,0 +1,48 @@
+[
+  {
+    "epoch": "warmup",
+    "start_ns": 260330864352476,
+    "end_ns": 260351364547071,
+    "clock_closed_ns": 260351364561645,
+    "drained_ns": 260352051068073,
+    "drain_ns": 686521002,
+    "opportunity_count": 83,
+    "admitted": 8,
+    "busy": 74,
+    "expired": 1,
+    "expired_ready": 0,
+    "claimed": 8,
+    "completed": 8,
+    "receiver_calls": [
+      8,
+      8
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null
+  },
+  {
+    "epoch": "measured",
+    "start_ns": 260352051185962,
+    "end_ns": 260356051185962,
+    "clock_closed_ns": 260356056034926,
+    "drained_ns": 260356234841862,
+    "drain_ns": 183655900,
+    "opportunity_count": 16,
+    "admitted": 8,
+    "busy": 8,
+    "expired": 0,
+    "expired_ready": 0,
+    "claimed": 8,
+    "completed": 8,
+    "receiver_calls": [
+      8,
+      8
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null
+  }
+]
