@@ -1,0 +1,4 @@
+benchmark_exit_status=0
+restoration_exit_status=0
+postflight_exit_status=0
+control_exit_status=0

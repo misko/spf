@@ -1,0 +1,28 @@
+--- pi/case.sh
++++ pi/case.sh
+@@ -12,7 +12,7 @@
+ runner_path=${ONEBLOCK_RUNNER:-"$job/runner/run.py"}
+ case "$runner_path" in
+     "$job/runner/run.py"|"$job/runner/run_capacity3.py"|"$job/runner/run_collector.py"|"$job/runner/run_trim.py"|\
+-    "$job/collector/run_live.py") ;;
++    "$job/collector/run_live.py"|"$job/runner/run_gc_freeze.py") ;;
+     *) exit 2 ;;
+ esac
+ 
+@@ -45,12 +45,15 @@
+ flock -n 8
+ set -o noclobber
+ inputs=(runner/*.py pi/*.sh cpu/snapshot.py)
+-if [[ "$runner_path" == "$job/runner/run_collector.py" || "$runner_path" == "$job/collector/run_live.py" ]]; then
++if [[ "$runner_path" == "$job/runner/run_collector.py" || "$runner_path" == "$job/collector/run_live.py" ||
++    "$runner_path" == "$job/runner/run_gc_freeze.py" ]]; then
+     inputs+=(cpu/collector.py)
+ fi
+ if [[ "$runner_path" == "$job/collector/run_live.py" ]]; then
+     inputs+=(collector/run_live.py collector/schedule.tsv collector/live.sh)
++elif [[ "$runner_path" == "$job/runner/run_gc_freeze.py" ]]; then
++    inputs+=(collector/run_live.py pi/schedule.tsv pi/allow_gc_freeze.patch)
+ fi
+ sha256sum "${inputs[@]}" > "raw/$label.runner.sha256"
+ {
+     printf '%q ' "${command[@]}"
