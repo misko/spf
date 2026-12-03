@@ -1,0 +1,31 @@
+{
+  "model_bundle_files": {
+    "input/capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+    "input/capture.zarr/data.mdb": "549f747122f27d14bf50a813d5e51865549fcfc38d895e3c8dba23edfa9d4b05",
+    "model/config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+    "model/checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "reference/native.json": "075901953f124524fee1c2d71f2d576d6e6f323dd16e8b67c58329ea25df552b",
+    "reference/native.npz": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2",
+    "reference/comparison.npz": "0c12805be9a8bc56bab50f5f355a51926a13059f728c5f58cfeb1e004cb2c36a",
+    "source.tar": "5b0af3a35669c807d538cdc7050e9dcc2a26a4ac24f01ff78c020eec12ef6b3b"
+  },
+  "frozen_admission_probes": {
+    "live.py": "0b462d731496dd51f78c3bede85560e74007a1f0965cec033f18347dfba58195",
+    "capture.py": "607e9d81298e96ef7fa714c05055c89c1e7bc095d230a5ed7391690348d846cf",
+    "admission.py": "71dc13682320eaf954e3b949469139a0cbf9ef996009d19116e26effd120451c",
+    "queue_adapter.py": "06bf421faec95a896ff16fc240a579fe5da48c7b871b9ecffcddbac657042f83"
+  },
+  "promoted_spf_source_tree": {
+    "sha256": "e9b7999e8affb1045a33ba5e3e644382d4ffd1fa0fd0f601c1bed57558d95e01",
+    "files": 1113,
+    "symlinks": 0
+  },
+  "installed_python_environment": {
+    "sha256": "b4c177df88528b0ae6edfae85080e831cb4ac037d832a3f279c5a67724e3f1cc",
+    "files": 40765,
+    "symlinks": 4
+  },
+  "cpu_governor": "ondemand",
+  "matches_before": true,
+  "mismatches": []
+}

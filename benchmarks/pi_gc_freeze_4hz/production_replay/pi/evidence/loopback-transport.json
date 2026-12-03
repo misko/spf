@@ -1,0 +1,143 @@
+{
+  "expected_iq_sha256": [
+    [
+      "ce12e52be634a36ea5babc0c02f22f897c26d9bb102cd84d9aa522d9e74e2421",
+      "486bc00e3d00e7df9247f886ea5955ec3fe0d19cc920918eaf7e509df6350856",
+      "f38902c917e7eb5a59bde544b04c743f690f3bdd7c7299c06953caad38e3ee4b",
+      "c3861b0c678026fe7e246991465278e3d97dd415da3621a0b83809d0d67fa79d",
+      "b0a0ce91e1407edaf6e1378e64428217c38349bc0ca407c913167ed1d1153458",
+      "3d1f1dec0cf1a0126ec32fc4cafb93669cf3971bed6296a5c0cae7eed41c024e",
+      "f7926f3e03471ee3dd189f37b3bf83e2225fab8304be11e104a0a44df1aba0d5",
+      "bb83c061a3d4055dbcc447d7061f41f0fe605f7b42a293271f020f6a0aaf9114",
+      "700a1998b8a8cb048fa275588c22d11ba2976b1fba63366ccb0702020d955501",
+      "81318c019c6db9b25e768d28883d09fb830cde6118eafde646d11886ead5a7d5",
+      "04d95625d982eb34b3de133253427c63ed34f9bfe769f2984e30a87427c9bc8d",
+      "24c4d5da461dae6971df1d5c7d090af66050facdc5521cd208494b9f87982766",
+      "1b5c730c207fa44524f5513d08837229313c3dc583588a64f4613809aca6335d",
+      "481a08951a35ebf4646a5e7792e71eb4808f7d9993c391c8ef8d52706125341c",
+      "0e86232e0254c778b555334aed53f67f40ccf58e17a70950548aac97c4551b8b",
+      "61218a62e2c0458bbdd36b22110f2149f79c3868fa4907fd57a0aa57d7fb7321",
+      "421202d39126d0679c75e1aa7385a65384fce80fb23a7e171a127d490624624c"
+    ],
+    [
+      "61a2920000417c84496915fc565ba6ac7c7474fab86af05bd9646b7bb636f173",
+      "f3daf35a04d38cecb3e4d5ccab60ce83a337338022de0f6c0e44b076c9091f82",
+      "7855c6e3c85d1be76511957baa41de03841f96197a00e211a6df5e9ee32eb1ff",
+      "5a26f97f9d0ffd2068fdf52bd43648324a53be69060f1d5df17560f442193cbd",
+      "e72a9d733b779e3a45dfd2839513e5f5b3a19196b96d95226c7cfb86904b72b5",
+      "56ff0e522505d2d7cc3a5d15f18e59a76d7961453d00b1180db480134e43f331",
+      "f7a415a432d2b577100164ec27ae1b381fd1f2beb4480c5594f8cdc68a86ac44",
+      "c4d1beae642544d4e75fcb851a0017472772669a5e2000e530c2611213904a90",
+      "fc059ec84ace10525f7ba49209d98f86eb327c8fd579123a291e1ed8c3b912bf",
+      "e7766f97cf316a146f83d6b76af44003131e6fefa34404ebc198fd51c8ffb00e",
+      "5cf02fb6fc62212c663a4e3df2e29f955311e97b3d48e79d18ec1da414e6d44d",
+      "613896c1023ca6692e95b35c01f707073412654270ed1f6d59cf46a123dd356a",
+      "7048b505ab15d8a146c9936904ae78bce40abeba0e7d8ccf9b3ebc0c4c0081eb",
+      "aaac5e461ff1f741ebc5cd81c0f559ebf3414845e9c118b093e8254a412c7b1c",
+      "802c9f1415ffdd9a318d5d3b48714c47ff3ce549f5e88d3e373e371c79c16e2f",
+      "22323fe03845866c5e49e8c45b0d7c3f7d94225a8ce5d369f7a939d6111140c8",
+      "200438b7a2e187abad271b566b763ccd662ce2aae6281836897037e2ba856cb9"
+    ]
+  ],
+  "libiio": [
+    0,
+    24,
+    "v0.24"
+  ],
+  "radios": [
+    {
+      "commands": {
+        "CLOSE": 1,
+        "EXIT": 2,
+        "OPEN": 1,
+        "PRINT": 1,
+        "READ": 92,
+        "READBUF": 17,
+        "SET": 2,
+        "TIMEOUT": 2
+      },
+      "completed_refills": 17,
+      "control_commands": [
+        [
+          "TIMEOUT",
+          "2500"
+        ],
+        [
+          "TIMEOUT",
+          "1500"
+        ],
+        [
+          "SET",
+          "iio:device0",
+          "BUFFERS_COUNT",
+          "1"
+        ],
+        [
+          "OPEN",
+          "iio:device0",
+          "524288",
+          "0000000f"
+        ],
+        [
+          "CLOSE",
+          "iio:device0"
+        ],
+        [
+          "SET",
+          "iio:device0",
+          "BUFFERS_COUNT",
+          "4"
+        ]
+      ],
+      "unexpected": []
+    },
+    {
+      "commands": {
+        "CLOSE": 1,
+        "EXIT": 2,
+        "OPEN": 1,
+        "PRINT": 1,
+        "READ": 92,
+        "READBUF": 17,
+        "SET": 2,
+        "TIMEOUT": 2
+      },
+      "completed_refills": 17,
+      "control_commands": [
+        [
+          "TIMEOUT",
+          "2500"
+        ],
+        [
+          "TIMEOUT",
+          "1500"
+        ],
+        [
+          "SET",
+          "iio:device0",
+          "BUFFERS_COUNT",
+          "1"
+        ],
+        [
+          "OPEN",
+          "iio:device0",
+          "524288",
+          "0000000f"
+        ],
+        [
+          "CLOSE",
+          "iio:device0"
+        ],
+        [
+          "SET",
+          "iio:device0",
+          "BUFFERS_COUNT",
+          "4"
+        ]
+      ],
+      "unexpected": []
+    }
+  ],
+  "samples_per_channel": 524288,
+  "transport": "libiio TCP loopback on 127.0.0.1"
+}

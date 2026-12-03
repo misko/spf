@@ -1,0 +1,205 @@
+{
+  "mode": "control",
+  "clock": "time.monotonic_ns",
+  "thread_clock": "time.thread_time_ns",
+  "main_native_tid": 85788,
+  "warmup": {
+    "completed": 8,
+    "start_ns": 421335438235651,
+    "drained_ns": 421354035299943,
+    "clock_closed_ns": 421353688491555,
+    "closed_ns": 421354035371573
+  },
+  "normalization": {
+    "start_ns": 421354035546387,
+    "stop_ns": 421354436463114,
+    "collected": 83778
+  },
+  "before_collect": {
+    "at_ns": 421354035376258,
+    "count": [
+      148,
+      10,
+      26
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2067,
+        "collected": 70072,
+        "uncollectable": 0
+      },
+      {
+        "collections": 187,
+        "collected": 148893,
+        "uncollectable": 0
+      },
+      {
+        "collections": 10,
+        "collected": 153331,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 790704,
+      "VmRSS": 783696,
+      "RssAnon": 584016
+    }
+  },
+  "freeze": null,
+  "before_measured": {
+    "at_ns": 421354436606873,
+    "count": [
+      50,
+      0,
+      0
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2067,
+        "collected": 70072,
+        "uncollectable": 0
+      },
+      {
+        "collections": 187,
+        "collected": 148893,
+        "uncollectable": 0
+      },
+      {
+        "collections": 11,
+        "collected": 237109,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 790704,
+      "VmRSS": 783696,
+      "RssAnon": 584016
+    }
+  },
+  "attached_ns": 421354436815114,
+  "measured": {
+    "completed": 7198,
+    "start_ns": 421354436821040,
+    "drained_ns": 423154544277903,
+    "clock_closed_ns": 423154436918712,
+    "closed_ns": 423154544351328
+  },
+  "detached_ns": 423154544358643,
+  "after_measured": {
+    "at_ns": 423154544359977,
+    "count": [
+      135,
+      9,
+      11
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2626,
+        "collected": 118879,
+        "uncollectable": 0
+      },
+      {
+        "collections": 237,
+        "collected": 162079,
+        "uncollectable": 0
+      },
+      {
+        "collections": 12,
+        "collected": 237822,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 1759680,
+      "VmRSS": 1461392,
+      "RssAnon": 1261712
+    }
+  },
+  "unfreeze": null,
+  "after_cleanup": {
+    "at_ns": 423154544525717,
+    "count": [
+      136,
+      9,
+      11
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2626,
+        "collected": 118879,
+        "uncollectable": 0
+      },
+      {
+        "collections": 237,
+        "collected": 162079,
+        "uncollectable": 0
+      },
+      {
+        "collections": 12,
+        "collected": 237822,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 1759680,
+      "VmRSS": 1461392,
+      "RssAnon": 1261712
+    }
+  },
+  "generation2": {
+    "capacity": 1024,
+    "started": 1,
+    "stopped": 1,
+    "fields": [
+      "start_ns",
+      "stop_ns",
+      "start_thread_cpu_ns",
+      "stop_thread_cpu_ns",
+      "native_tid",
+      "stop_native_tid",
+      "collected",
+      "uncollectable"
+    ],
+    "records": [
+      [
+        422744744255680,
+        422745132620876,
+        292079066808,
+        292467226732,
+        85788,
+        85788,
+        713,
+        0
+      ]
+    ]
+  },
+  "run_succeeded": true
+}

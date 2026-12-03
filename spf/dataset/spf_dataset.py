@@ -695,6 +695,9 @@ class v5inferencedataset(Dataset):
     def write_to_idx(self, idx, ridx, raw):
         # this is the heavy lifting of processing, do it on this process
         rendered_data = self.render_session(ridx, raw)
+        if "signal_matrix" in self.skip_fields:
+            rendered_data = rendered_data.copy()
+            rendered_data.pop("signal_matrix", None)
         self.incoming_queue.put((idx, ridx, rendered_data))
 
 

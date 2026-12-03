@@ -1,0 +1,6 @@
+{
+  "allocated_bytes_at_every_read": 12582912,
+  "observations": 24,
+  "inferred_ordinary_kernel_blocks_per_radio": 4,
+  "interpretation": "3 completed blocks plus the one block held after DMA dequeue"
+}

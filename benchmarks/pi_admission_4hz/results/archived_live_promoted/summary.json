@@ -1,0 +1,205 @@
+{
+  "counts": {
+    "warmup": 8,
+    "completed": 8,
+    "error": 0
+  },
+  "forwards": 16,
+  "target_hz": 2.0,
+  "achieved_hz": 2.108477418527336,
+  "capture_completion_hz": 2.0032752657706947,
+  "bearing_completion_hz": 2.000495672529476,
+  "bearing_gaps_over_period": 4,
+  "prefetch": 1,
+  "overlap_archive": true,
+  "audit_features": true,
+  "pair_poll_ms": 2.0,
+  "target_slots": 8,
+  "samples_per_channel": 524288,
+  "timing": {
+    "acquisition_ms": {
+      "min": 98.506352,
+      "p50": 98.705603,
+      "p95": 103.28798094999999,
+      "p99": 104.88881459,
+      "max": 105.289023
+    },
+    "capture_wait_ms": {
+      "min": 105.359393,
+      "p50": 309.275223,
+      "p95": 309.87854054999997,
+      "p99": 309.89783451,
+      "max": 309.902658
+    },
+    "capture_ready_to_render_ms": {
+      "min": 0.045667,
+      "p50": 0.06370400000000001,
+      "p95": 0.0656975,
+      "p99": 0.06580670000000001,
+      "max": 0.065834
+    },
+    "render_record_ms": {
+      "min": 144.117101,
+      "p50": 144.56277649999998,
+      "p95": 150.90608550000002,
+      "p99": 151.9583675,
+      "max": 152.221438
+    },
+    "render_to_pair_ready_ms": {
+      "min": 144.29986,
+      "p50": 145.97674999999998,
+      "p95": 151.51797575,
+      "p99": 152.15604955,
+      "max": 152.315568
+    },
+    "render_to_bearing_ms": {
+      "min": 187.034033,
+      "p50": 188.032394,
+      "p95": 193.44191635,
+      "p99": 194.30362727000002,
+      "max": 194.519055
+    },
+    "dispatch_to_archive_done_ms": {
+      "min": 242.776916,
+      "p50": 243.27209249999999,
+      "p95": 251.19299845,
+      "p99": 251.70969169,
+      "max": 251.838865
+    },
+    "archive_join_wait_ms": {
+      "min": 0.016185,
+      "p50": 0.016741,
+      "p95": 0.017394549999999998,
+      "p99": 0.01750851,
+      "max": 0.017537
+    },
+    "nn_archive_overlap_ms": {
+      "min": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 0.0
+    },
+    "wrapper_ms": {
+      "min": 37.760688,
+      "p50": 38.210595999999995,
+      "p95": 38.60073205,
+      "p99": 38.71407521,
+      "max": 38.742411
+    },
+    "pf_update_estimate_ms": {
+      "min": 2.750279,
+      "p50": 2.8603075000000002,
+      "p95": 5.605239699999999,
+      "p99": 5.896310339999999,
+      "max": 5.969078
+    },
+    "elapsed_ms": {
+      "min": 285.906626,
+      "p50": 286.6350705,
+      "p95": 294.69686715,
+      "p99": 294.93826383,
+      "max": 294.998613
+    },
+    "schedule_to_bearing_ms": {
+      "min": 285.975047,
+      "p50": 286.7044875,
+      "p95": 294.7707918,
+      "p99": 295.01361116,
+      "max": 295.074316
+    },
+    "refill_skew_ms": {
+      "min": 0.226852,
+      "p50": 0.8138985000000001,
+      "p95": 1.07436755,
+      "p99": 1.10927431,
+      "max": 1.118001
+    },
+    "oldest_host_refill_to_bearing_ms": {
+      "min": 254.76122,
+      "p50": 255.89090499999998,
+      "p95": 261.10025765,
+      "p99": 261.96517793,
+      "max": 262.181408
+    },
+    "capture_completion_gap_ms": {
+      "min": 493.426633,
+      "p50": 499.933358,
+      "p95": 500.7728556,
+      "p99": 501.00896232,
+      "max": 501.067989
+    },
+    "bearing_completion_gap_ms": {
+      "min": 491.241557,
+      "p50": 500.209785,
+      "p95": 506.4320142,
+      "p99": 507.16457484,
+      "max": 507.347715
+    }
+  },
+  "deadline_met": 8,
+  "late_by_period_at_dispatch": 0,
+  "estimated_transport_iq_bytes": 0,
+  "unique_iq_pairs": 8,
+  "torch_threads": 4,
+  "nice": 19,
+  "numba_threads": 2,
+  "numba_threading_layer": "omp",
+  "aten_cpu_capability_environment": null,
+  "torch_cpu_capability": "DEFAULT",
+  "peak_rss_kib": 865056,
+  "pf": {
+    "particles": 32768,
+    "seed": 0,
+    "dt": 1.0,
+    "noise_std": [
+      0.075,
+      0.001
+    ]
+  },
+  "mode": "capture_native_recorded_iq_replay",
+  "archive": "/home/pi/spf-benchmark/2026_12_01_admission_4hz/results/byte_audit_on/iq.zarr",
+  "radio_contexts_opened": 0,
+  "original_metadata_in_writer": true,
+  "recorded_and_verified": false,
+  "phase_audit": "Computed and hashed at acquisition. The writer receives the archived phase.",
+  "live_acquisition_included": false,
+  "resolved_spf_init": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/promoted/spf/__init__.py",
+  "dataset_source_file": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/promoted/spf/dataset/spf_dataset.py",
+  "dataset_sha256": "5f749cc4b654afd9e021240d07e53f63d5a59eaf41f06d819d65a2917941db69",
+  "rf_sha256": "92642ce736f9164daed82b342ab7318c39bd338e077fca7f8428ee4fe1db992c",
+  "get_avg_phase_fast2_nogil": true,
+  "verified_input_sha256": {
+    "input/capture.yaml": "71e1de5ce038670dd03159a28f65b0cbe8add5284d6bb0c47d2fd2c447003a74",
+    "model/config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+    "model/checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564"
+  },
+  "steering_sha256": [
+    "e6649bb1bff0f813806ba7d73870c42d27acf634637639fba410cf08ce50ca9f",
+    "e6649bb1bff0f813806ba7d73870c42d27acf634637639fba410cf08ce50ca9f"
+  ],
+  "host_start": {
+    "temperature_c": 55.65,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      1.57763671875,
+      1.830078125,
+      1.326171875
+    ]
+  },
+  "host_end": {
+    "temperature_c": 57.3,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      1.6201171875,
+      1.8125,
+      1.3330078125
+    ]
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

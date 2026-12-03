@@ -15,6 +15,12 @@ import torch
 import tqdm
 from scipy.stats import trim_mean
 
+from spf.dataset.windowed_preprocessing import (
+    detrend_window_signal,
+    supports_detrended_window_signal,
+    supports_fused_windowed_preprocessing,
+    windowed_beamformer_and_stats,
+)
 from spf.rf import (
     beamformer_given_steering_nomean,
     beamformer_given_steering_nomean_cp,
@@ -405,14 +411,32 @@ def segment_session(
     # and N is the number of IQ samples in the session
     # v = z.receivers[receiver].signal_matrix[session_idx][:].astype(np.complex64)
 
+    use_fused_windows = (
+        not skip_detrend
+        and skip_segmentation
+        and not skip_beamformer
+        and fast_beamformer
+        and not gpu
+        and supports_fused_windowed_preprocessing(
+            v,
+            kwrgs.get("steering_vectors"),
+            kwrgs.get("window_size"),
+            kwrgs.get("stride"),
+            kwrgs.get("trim"),
+        )
+    )
+
     # Detrend the signal to remove DC offsets and linear trends
     # The detrend_np function:
     # 1. Divides the signal into windows (1024 samples by default)
     # 2. Fits a linear trend to both the real and imaginary parts of each antenna's signal
     # 3. Subtracts the trend to center the signal around zero
     # 4. This improves phase estimation by removing hardware biases and drift
-    if not skip_detrend:
+    if use_fused_windows:
+        v = detrend_window_signal(v)
+    elif not skip_detrend:
         v = detrend_np(v)
+    use_fused_windows = use_fused_windows and supports_detrended_window_signal(v)
 
     segmentation_results = {}
 
@@ -494,7 +518,12 @@ def segment_session(
 
     nthetas = kwrgs["steering_vectors"].shape[0]  # Number of angle bins for beamforming
     if not skip_beamformer:
-        if gpu:
+        if use_fused_windows:
+            (
+                segmentation_results["windowed_beamformer"],
+                segmentation_results["all_windows_stats"],
+            ) = windowed_beamformer_and_stats(v, kwrgs["steering_vectors"], kwrgs["trim"])
+        elif gpu:
             # GPU version of beamforming (much faster for large arrays)
             # The beamformer_given_steering_nomean_cp function:
             # 1. Applies the precomputed steering vectors to the signal matrix
@@ -612,12 +641,13 @@ def segment_session(
             # If no signal windows were identified, use placeholder values
             segmentation_results["weighted_windows_stats"] = np.array([-1, -1, -1])
     else:
-        segmentation_results["all_windows_stats"] = get_all_windows_stats(
-            v=v,
-            window_size=kwrgs["window_size"],
-            stride=kwrgs["stride"],
-            trim=kwrgs["trim"],
-        )[1]
+        if not use_fused_windows:
+            segmentation_results["all_windows_stats"] = get_all_windows_stats(
+                v=v,
+                window_size=kwrgs["window_size"],
+                stride=kwrgs["stride"],
+                trim=kwrgs["trim"],
+            )[1]
 
         # Transpose the window statistics for easier processing
         # all_windows_stats shape is (3, N_windows) where:

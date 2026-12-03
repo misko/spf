@@ -1,0 +1,42 @@
+{
+  "candidate": "/home/pi/spf-benchmark/2026_12_01_admission_4hz/results/archived_live_promoted",
+  "golden": "/home/pi/spf-benchmark/2026_12_01_admission_4hz/results/archived_live_baseline",
+  "pairs": 16,
+  "audit_required": true,
+  "exact": {
+    "frame_indices": true,
+    "source_indices": true,
+    "source_timestamps": true,
+    "single_both": true,
+    "north_both": true,
+    "live_mean": true,
+    "live_variance": true,
+    "iq_sha256": true,
+    "phase_sha256": true,
+    "archived_phase_sha256": true,
+    "model_input_sha256": true,
+    "model_output_sha256": true,
+    "north_likelihood_sha256": true,
+    "rendered_fields": true,
+    "craft_single": true,
+    "craft_paired": true,
+    "input_identity": true,
+    "steering_identity": true,
+    "audit_artifacts": true,
+    "source_metadata_sha256": true
+  },
+  "passed": true,
+  "warmup_pairs": 8,
+  "scored_pairs": 8,
+  "capture_to_promoted_replay": {
+    "model_input_sha256": true,
+    "model_output_sha256": true,
+    "north_likelihood_sha256": true,
+    "single_likelihoods": true,
+    "paired_likelihoods": true,
+    "mean": true,
+    "variance": true
+  },
+  "replay_logic_sha256": "1d1938259b24fd594536edd33cd8ef3fa13c28f03e650f9dbb44ac2ab71fd11d",
+  "headline_timing": false
+}
