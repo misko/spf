@@ -288,10 +288,12 @@ def parse_args():
         "--realtime",
         action=argparse.BooleanOptionalAction,
         default=False,
+        help="Render features during collection. For live bearing output, use python -m spf.pi_inference live.",
     )
 
     parser.add_argument(
-        "--inference", action=argparse.BooleanOptionalAction, default=False
+        "--inference", action=argparse.BooleanOptionalAction, default=False,
+        help="Set the inference flag in the collection YAML. For bearing output, use python -m spf.pi_inference.",
     )
     parser.add_argument(
         "--write-to-disk", action=argparse.BooleanOptionalAction, default=True
@@ -511,9 +513,6 @@ if __name__ == "__main__":
         )
     )
 
-    if args.inference:
-        pass
-
     if args.checkpoint:
         # load model config and use that theta
         from spf.scripts.train_utils import load_config_from_fn
@@ -623,9 +622,6 @@ if __name__ == "__main__":
             data_collector.start()
             try:
                 while data_collector.is_collecting():
-                    # if args.realtime:
-                    #     for x in nn_ds: # x[1]['paired'].shape  / torch.Size([1, 65])
-                    #         pass
                     check_exit()
                     # is_planner_in_control() used to be read once, to decide
                     # when to START, and never again -- so a capture ran on
