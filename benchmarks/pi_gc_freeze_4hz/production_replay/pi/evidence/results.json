@@ -1,0 +1,97 @@
+{
+  "replay": {
+    "pairs": 80,
+    "warmup_pairs": 8,
+    "scored_pairs": 72,
+    "identical": [
+      "source_rows",
+      "source_timestamps",
+      "source_iq",
+      "model_inputs",
+      "model_heads",
+      "pf_mean",
+      "pf_variance",
+      "pf_particles_and_weights",
+      "north_likelihoods"
+    ]
+  },
+  "live_loopback": {
+    "pairs": 16,
+    "warmup_pairs": 8,
+    "scored_pairs": 8,
+    "transport": "libiio TCP loopback on 127.0.0.1",
+    "native_refills": [
+      17,
+      17
+    ],
+    "discarded_priming_pairs": 1,
+    "wire_iq_bytes": 142606336,
+    "exact_decoded_iq": true,
+    "model_heads_and_finite_pf_estimates": true
+  },
+  "matched_loopback_replay": {
+    "pairs": 16,
+    "identical_source_fields": [
+      "system_timestamp",
+      "heading_deg",
+      "rx_theta_in_pis",
+      "rx_spacing",
+      "rx_lo",
+      "rx_bandwidth",
+      "sha256"
+    ],
+    "identical_outputs": [
+      "model_inputs",
+      "heads",
+      "north_likelihoods",
+      "estimate",
+      "particles_and_weights"
+    ]
+  },
+  "hardware": {
+    "warmup_offered": 74,
+    "scored_offered": 72,
+    "warmup_counts": {
+      "acquisition_busy": 1,
+      "admitted": 8,
+      "completed": 8,
+      "completion_limit_reserved": 1,
+      "downstream_full": 64,
+      "expired_offer": 1
+    },
+    "scored_counts": {
+      "admitted": 72,
+      "completed": 72,
+      "completion_limit_reserved": 1,
+      "expired_offer": 0
+    },
+    "scored_tick_range": [
+      74,
+      145
+    ],
+    "timing_ms": {
+      "output_gap": {
+        "p95": 262.291,
+        "max": 298.156
+      },
+      "scheduled_to_estimate": {
+        "p95": 350.981,
+        "max": 392.399
+      },
+      "ready_to_estimate": {
+        "p95": 177.762,
+        "max": 224.91
+      }
+    },
+    "allocator_trim": {
+      "completed": 64,
+      "event": "malloc_trim",
+      "finished_ns": 431357345240579,
+      "result": 1,
+      "started_ns": 431357344592154
+    },
+    "scored_pairs_after_trim": 8,
+    "ordinary_kernel_blocks_before_and_after": 4,
+    "static_radio_settings_restored": true
+  }
+}

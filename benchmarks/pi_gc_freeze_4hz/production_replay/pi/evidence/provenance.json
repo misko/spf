@@ -1,0 +1,172 @@
+{
+  "environment": {
+    "architecture": "aarch64",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "host": "pispf01",
+    "nice": 19,
+    "packages": {
+      "numba": "0.61.0",
+      "numpy": "2.1.3",
+      "torch": "2.6.0",
+      "zarr": "2.18.4"
+    },
+    "python": "3.11.2"
+  },
+  "evidence_sha256": {
+    "hardware-run.json": "892ce685cb40c5d5b4c47a84d1882980d8a79a0271139c61d63204defc3527be",
+    "hardware.jsonl.gz": "94db0dbcc61d9ec1cabbdb4caf476786108577adef750678ac27d64c4e285ef6",
+    "loopback-replay.jsonl.gz": "8ad96e2b01de3da8b5cb673b5fa298d0aaf43d13cd6c5cf4c38e44c3f9294cca",
+    "loopback-transport.json": "ce11c3f2791f906bcf8c4b16970e5e1217705e864d941fd50de5f15a6cb067f8",
+    "loopback.jsonl.gz": "82b77af68b512bcbb4ef6f5fb87a0ae77878cc397e52a923762c5e150b2acd04",
+    "replay.jsonl.gz": "7300343ecddae05329c66c2c53012539be5b8ed4fbff245d30d300cd6b84a942"
+  },
+  "matched_loopback_replay": {
+    "command": "taskset -c 0-3 /home/pi/spf-virtualenv/bin/python -B -u -m spf.pi_inference replay --archive /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/matched.zarr --capture-config /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/radios.yaml --frames 16 --audit --diagnostics --model-config /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/config.yml --checkpoint /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/checkpoint_e1_s100000.pth --output /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/matched.jsonl",
+    "diagnostics": [
+      {
+        "collected": 88606,
+        "event": "gc_freeze",
+        "finished_ns": 431461087854929,
+        "frozen": 577084,
+        "started_ns": 431460654188762
+      }
+    ],
+    "exit_status": 0
+  },
+  "protected_inputs": {
+    "capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+    "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+    "frames.jsonl": "c75ad422821ade5c3651007eb73055078be88e6ac98a819bd9587cc3361e87e5",
+    "native.json": "075901953f124524fee1c2d71f2d576d6e6f323dd16e8b67c58329ea25df552b",
+    "native.npz": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2"
+  },
+  "runs": {
+    "hardware": {
+      "command": "taskset -c 0-3 /home/pi/spf-virtualenv/bin/python -B -u -m spf.pi_inference live --radio-config /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/hardware/radios.yaml --frames 80 --heading-deg 0 --model-config /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/config.yml --checkpoint /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/checkpoint_e1_s100000.pth --output /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/hardware/frames.jsonl --diagnostics",
+      "diagnostics": [
+        {
+          "counts": {
+            "acquisition_busy": 1,
+            "admitted": 8,
+            "completed": 8,
+            "completion_limit_reserved": 1,
+            "downstream_full": 64,
+            "expired_offer": 1
+          },
+          "event": "admission",
+          "phase": "warmup"
+        },
+        {
+          "collected": 98945,
+          "event": "gc_freeze",
+          "finished_ns": 431341257424034,
+          "frozen": 577739,
+          "started_ns": 431340808168677
+        },
+        {
+          "completed": 64,
+          "event": "malloc_trim",
+          "finished_ns": 431357345240579,
+          "result": 1,
+          "started_ns": 431357344592154
+        },
+        {
+          "counts": {
+            "admitted": 72,
+            "completed": 72,
+            "completion_limit_reserved": 1,
+            "expired_offer": 0
+          },
+          "event": "admission",
+          "phase": "measured"
+        }
+      ],
+      "exit_status": 0,
+      "protected_after_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601",
+      "protected_before_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601"
+    },
+    "loopback": {
+      "command": "taskset -c 0-3 /home/pi/spf-virtualenv/bin/python -B -u /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/live_loopback.py --archive /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/input/capture.zarr --radio-config /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/radios.yaml --fixture-pairs 17 --evidence /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/transport.json -- --frames 16 --heading-deg 0 --audit --model-config /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/config.yml --checkpoint /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/checkpoint_e1_s100000.pth --output /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/loopback/frames.jsonl --diagnostics",
+      "diagnostics": [
+        {
+          "counts": {
+            "admitted": 8,
+            "completed": 8,
+            "downstream_full": 63,
+            "expired_offer": 2
+          },
+          "event": "admission",
+          "phase": "warmup"
+        },
+        {
+          "collected": 71456,
+          "event": "gc_freeze",
+          "finished_ns": 431431726812484,
+          "frozen": 578695,
+          "started_ns": 431431314770899
+        },
+        {
+          "counts": {
+            "admitted": 8,
+            "completed": 8,
+            "expired_offer": 0
+          },
+          "event": "admission",
+          "phase": "measured"
+        }
+      ],
+      "exit_status": 0,
+      "protected_after_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601",
+      "protected_before_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601"
+    },
+    "replay": {
+      "command": "taskset -c 0-3 /home/pi/spf-virtualenv/bin/python -B -u -m spf.pi_inference replay --archive /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/input/capture.zarr --capture-config /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/input/capture.yaml --frames 80 --audit --model-config /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/config.yml --checkpoint /home/pi/spf-benchmark/2026_11_28_fp32_paired_100k/model/checkpoint_e1_s100000.pth --output /home/pi/spf-benchmark/2026_12_03_production_final.qAakXh/results/replay/frames.jsonl --diagnostics",
+      "diagnostics": [
+        {
+          "collected": 81345,
+          "event": "gc_freeze",
+          "finished_ns": 431388361260499,
+          "frozen": 577141,
+          "started_ns": 431387927614023
+        },
+        {
+          "completed": 64,
+          "event": "malloc_trim",
+          "finished_ns": 431401369738334,
+          "result": 1,
+          "started_ns": 431401368853003
+        }
+      ],
+      "exit_status": 0,
+      "protected_after_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601",
+      "protected_before_sha256": "9bcbca23f932112aa6ff8ad67af668735088748ba75c3eef4cf49fd158695601"
+    }
+  },
+  "source_manifest": {
+    "all_runs_same_manifest": true,
+    "python_files_checked": 308,
+    "selected_sha256": {
+      "spf/data_collector.py": "2fbc9a24f9701b4af5175e821f04183600f0d8cc2c7f066b66e3a65df6cde9a3",
+      "spf/dataset/segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+      "spf/dataset/spf_dataset.py": "5f749cc4b654afd9e021240d07e53f63d5a59eaf41f06d819d65a2917941db69",
+      "spf/dataset/spf_nn_dataset_wrapper.py": "8336aace04577e0c1b6272ffd96cdc08d209539c4461abaa8f9dde2465fdf89e",
+      "spf/dataset/windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe",
+      "spf/filters/filters.py": "0ac3490d0d0eadd420050a7cb454bd9f7c7f6c93f14d0713316615e9cb056545",
+      "spf/filters/particle_dual_radio_nn_filter.py": "591b9de94ecc2666e0af3c65f0892148d3b20a6a8775315534a408dd8931d483",
+      "spf/pi_inference/__init__.py": "0211fdc5c5631f16092e300686f6f20a702be31b46e4e742b8d81343a292570d",
+      "spf/pi_inference/__main__.py": "22b92d182d7bda14f3d2a84d29d96d5c860be3320a90d524b253f78d19fda3b2",
+      "spf/pi_inference/iio_decoder.py": "eb397702661951316a6c6492a9ca2f21ef038ecacaf8e4573fe9d1e90eb46c9c",
+      "spf/pi_inference/live.py": "53cefcf4e96c4931d2f93cef8ab04e6aee46f4d3250415f746df2f358889594e",
+      "spf/pi_inference/runtime.py": "18909351bcc48d043e2e3e9e2199aa54075c26855e592f9265498493903f2a09",
+      "spf/pi_inference/scheduling.py": "9ce1795355b515b5bfa17dc38b8dcc63d19c0f26cbfab464006a7c0e961ebcf6",
+      "spf/pi_inference/sources.py": "4da24b62fd2ba1085ddd320f2477c4763beeb46552c5d3183561913fcf2788ad"
+    },
+    "sha256": "6f061ed798d02a29404fb2dea5421add051fc909209928b5d0b99f17f55f2bbc"
+  }
+}

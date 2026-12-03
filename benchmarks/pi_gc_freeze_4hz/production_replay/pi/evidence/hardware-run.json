@@ -1,0 +1,252 @@
+{
+  "diagnostics": [
+    {
+      "counts": {
+        "acquisition_busy": 1,
+        "admitted": 8,
+        "completed": 8,
+        "completion_limit_reserved": 1,
+        "downstream_full": 64,
+        "expired_offer": 1
+      },
+      "event": "admission",
+      "phase": "warmup"
+    },
+    {
+      "collected": 98945,
+      "event": "gc_freeze",
+      "finished_ns": 431341257424034,
+      "frozen": 577739,
+      "started_ns": 431340808168677
+    },
+    {
+      "completed": 64,
+      "event": "malloc_trim",
+      "finished_ns": 431357345240579,
+      "result": 1,
+      "started_ns": 431357344592154
+    },
+    {
+      "counts": {
+        "admitted": 72,
+        "completed": 72,
+        "completion_limit_reserved": 1,
+        "expired_offer": 0
+      },
+      "event": "admission",
+      "phase": "measured"
+    }
+  ],
+  "radio_after": [
+    {
+      "firmware": "v0.63-plutoplus-spf-continuous-fast-scan",
+      "idle_queue_bytes": 0,
+      "inferred_ordinary_kernel_blocks": 4,
+      "ordinary_held_block_pending_bytes": [
+        12582912,
+        12582912,
+        12582912
+      ],
+      "scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "serial": "1040007c4a94000211000b009186843ef2",
+      "state": {
+        "bandwidth": "18000000",
+        "bandwidth1": "18000000",
+        "dual_rx_debug_attr": "1",
+        "fir": "0",
+        "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+        "gain0": "71.000000 dB",
+        "gain1": "59.000000 dB",
+        "lo": "2400000000",
+        "mode0": "slow_attack",
+        "mode1": "slow_attack",
+        "phase_inversion_debug_attr": "0",
+        "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+        "rx_powerdown": "0",
+        "sample_rate": "30720000",
+        "sample_rate1": "30720000",
+        "tx": {
+          "dds_raw": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gains": [
+            "-80.000000 dB",
+            "-80.000000 dB"
+          ],
+          "lo": "2450000000",
+          "powerdown": "0"
+        }
+      }
+    },
+    {
+      "firmware": "v0.59-plutoplus-spf-dual-rx-counter-fix",
+      "idle_queue_bytes": 0,
+      "inferred_ordinary_kernel_blocks": 4,
+      "ordinary_held_block_pending_bytes": [
+        12582912,
+        12582912,
+        12582912
+      ],
+      "scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "serial": "104000bac4950008230026001b440a003a",
+      "state": {
+        "bandwidth": "18000000",
+        "bandwidth1": "18000000",
+        "dual_rx_debug_attr": "1",
+        "fir": "0",
+        "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+        "gain0": "71.000000 dB",
+        "gain1": "71.000000 dB",
+        "lo": "2400000000",
+        "mode0": "slow_attack",
+        "mode1": "slow_attack",
+        "phase_inversion_debug_attr": "0",
+        "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+        "rx_powerdown": "0",
+        "sample_rate": "30720000",
+        "sample_rate1": "30720000",
+        "tx": {
+          "dds_raw": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gains": [
+            "-80.000000 dB",
+            "-80.000000 dB"
+          ],
+          "lo": "2450000000",
+          "powerdown": "0"
+        }
+      }
+    }
+  ],
+  "radio_before": [
+    {
+      "firmware": "v0.63-plutoplus-spf-continuous-fast-scan",
+      "idle_queue_bytes": 0,
+      "inferred_ordinary_kernel_blocks": 4,
+      "ordinary_held_block_pending_bytes": [
+        12582912,
+        12582912,
+        12582912
+      ],
+      "scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "serial": "1040007c4a94000211000b009186843ef2",
+      "state": {
+        "bandwidth": "18000000",
+        "bandwidth1": "18000000",
+        "dual_rx_debug_attr": "1",
+        "fir": "0",
+        "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+        "gain0": "71.000000 dB",
+        "gain1": "55.000000 dB",
+        "lo": "2400000000",
+        "mode0": "slow_attack",
+        "mode1": "slow_attack",
+        "phase_inversion_debug_attr": "0",
+        "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+        "rx_powerdown": "0",
+        "sample_rate": "30720000",
+        "sample_rate1": "30720000",
+        "tx": {
+          "dds_raw": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gains": [
+            "-80.000000 dB",
+            "-80.000000 dB"
+          ],
+          "lo": "2450000000",
+          "powerdown": "0"
+        }
+      }
+    },
+    {
+      "firmware": "v0.59-plutoplus-spf-dual-rx-counter-fix",
+      "idle_queue_bytes": 0,
+      "inferred_ordinary_kernel_blocks": 4,
+      "ordinary_held_block_pending_bytes": [
+        12582912,
+        12582912,
+        12582912
+      ],
+      "scan_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "serial": "104000bac4950008230026001b440a003a",
+      "state": {
+        "bandwidth": "18000000",
+        "bandwidth1": "18000000",
+        "dual_rx_debug_attr": "1",
+        "fir": "0",
+        "fir_table": "FIR Rx: 0,0 Tx: 0,0",
+        "gain0": "71.000000 dB",
+        "gain1": "71.000000 dB",
+        "lo": "2400000000",
+        "mode0": "slow_attack",
+        "mode1": "slow_attack",
+        "phase_inversion_debug_attr": "0",
+        "rx_path_rates": "BBPLL:983040000 ADC:245760000 R2:122880000 R1:61440000 RF:30720000 RXSAMP:30720000",
+        "rx_powerdown": "0",
+        "sample_rate": "30720000",
+        "sample_rate1": "30720000",
+        "tx": {
+          "dds_raw": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gains": [
+            "-80.000000 dB",
+            "-80.000000 dB"
+          ],
+          "lo": "2450000000",
+          "powerdown": "0"
+        }
+      }
+    }
+  ]
+}

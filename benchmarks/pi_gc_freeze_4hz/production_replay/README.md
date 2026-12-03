@@ -11,6 +11,8 @@ The production loader retains the archived V7 metadata. The stock benchmark cons
 
 The actual production command must reject a copy of the capture YAML with receiver 0's mount rotated 180° before emitting any estimate. The earlier batch PF track provides a second control for the comparisons of mean and variance. It used a different receiver mount and model execution path.
 
+The device run on pispf01 also checked 80 original Pi outputs and injected recorded IQ through the live libiio path. [Device validation](pi/README.md)
+
 ## Check the saved result
 
 Run the standard-library verifier from the repository root. It recomputes the comparison from both compressed per-frame digest projections.
