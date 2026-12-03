@@ -7,7 +7,6 @@ from spf.filters.filters import (
 )
 from spf.dataset.spf_dataset import v5spfdataset, segmentation_based_keys
 from spf.rf import torch_pi_norm_pi
-import torch
 
 
 class PFSingleThetaDualRadioNN(ParticleFilter):
@@ -156,8 +155,6 @@ precompute_cache = "/mnt/md2/cache/precompute_cache_3p6/"
 inference_cache = "/mnt/md2/cache/inference"
 
 from spf.dataset.spf_nn_dataset_wrapper import v5spfdataset_nn_wrapper
-
-from spf.dataset.spf_dataset import v5spfdataset, segmentation_based_keys
 
 ds = v5spfdataset(
     # "/mnt/md2/cache/nosig_data/wallarrayv3_2024_08_21_03_09_04_nRX2_rx_circle_spacing0p05075.zarr",

@@ -12,7 +12,6 @@ from spf.model_training_and_inference.models.single_point_networks_inference imp
     convert_datasets_config_to_inference,
     get_nn_inference_on_ds_and_cache,
 )
-import torch
 
 nthetas = 65
 
