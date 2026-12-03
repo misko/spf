@@ -124,9 +124,11 @@ def replay(args):
                yaml.safe_load(args.capture_yaml.read_text())["receivers"]]
     with np.load(args.manifest, allow_pickle=False) as manifest:
         indices, timestamps, iq_sha = (manifest[key] for key in ("source_indices", "source_timestamps", "iq_sha256"))
-        check(all(array.shape == (FULL_PAIRS, 2) for array in (indices, timestamps, iq_sha)),
-              f"Expected {FULL_PAIRS} paired rows in the complete capture manifest")
-        np.testing.assert_array_equal(manifest["frame_indices"], np.arange(FULL_PAIRS))
+        manifest_pairs = len(manifest["frame_indices"])
+        check(args.pairs <= manifest_pairs <= FULL_PAIRS
+              and all(array.shape == (manifest_pairs, 2) for array in (indices, timestamps, iq_sha)),
+              f"Expected {args.pairs} to {FULL_PAIRS} paired rows in the capture manifest")
+        np.testing.assert_array_equal(manifest["frame_indices"], np.arange(manifest_pairs))
     check((indices >= 0).all() and (np.diff(indices, axis=0) > 0).all(), "Source rows must be unique and ordered")
 
     def digest(value):
@@ -208,11 +210,13 @@ def replay(args):
             rendered = render(radio, raw)
             row["rendered"].append(mapping_digest({key: value for key, value in rendered.items()
                                                    if key not in (*snapshot.ARCHIVE_STATISTICS, "signal_matrix")}))
+            row["rendered_features"].append({key: digest(rendered[key]) for key in
+                                             ("windowed_beamformer", "all_windows_stats")})
             return rendered
 
         def observe(frame):
             nonlocal row, source_iq
-            row = dict(frame=frame, source=[], rendered=[], detrended_iq=[], raw_window_features=[])
+            row = dict(frame=frame, source=[], rendered=[], rendered_features=[], detrended_iq=[], raw_window_features=[])
             for radio, index in enumerate(indices[frame]):
                 metadata = {key: values[index] for key, values in source_columns[radio].items()}
                 timestamp = float(metadata["system_timestamp"])
