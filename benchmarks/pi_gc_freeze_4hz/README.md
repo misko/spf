@@ -2,6 +2,10 @@
 
 The report compares two recording-off, 30-minute live arms on a Raspberry Pi 5 with dual Pluto+ receivers. Each arm collects generation 2 after warmup. The second arm freezes the remaining tracked objects before scoring. [Results and methods](report.md)
 
+## Check inference against the original implementation
+
+The recorded-data checks use one August 7 RO3 recording, FP32 checkpoint 100k and PF seed 0. The paced Pi replay covers the first 80 pairs. The Kalman replay streams all 684 and checks them against previously saved capture-native outputs. Both directories include a verifier that runs on the published frame digests. [Pi replay](replay/README.md) · [Full-record replay](full_replay/README.md) · [Results and GPS comparison](../../reports/2026_12_03_pi_4hz_gc_freeze.md)
+
 ## Recalculate the published results
 
 From the repository root, use Python 3.11 or later. The calculation uses only the standard library.

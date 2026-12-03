@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "files_per_tree": 1113,
+  "baseline_root": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/baseline",
+  "promoted_root": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/promoted",
+  "overlay": {
+    "spf/dataset/segmentation.py": {
+      "baseline": "39fb42a1aac083546cbc185ebe308f59c251659efdd125b41ac10f3d690826a5",
+      "promoted": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117"
+    },
+    "spf/dataset/windowed_preprocessing.py": {
+      "baseline": "ef6ee060712a95c8467cd8055f9df6d540950f34ea2aba4ece009cc366172a43",
+      "promoted": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+    }
+  },
+  "identical_windowed_functions": [
+    "_is_contiguous_complex64",
+    "_max_component_magnitude",
+    "supports_detrended_window_signal",
+    "supports_fused_windowed_preprocessing",
+    "unique_steering",
+    "_window_stats",
+    "windowed_beamformer_and_stats"
+  ],
+  "unchanged_rf_sha256": "92642ce736f9164daed82b342ab7318c39bd338e077fca7f8428ee4fe1db992c",
+  "unchanged_shared_detrend_sha256": "51b569c07e949c35080f73dfcf91dfcbec0e94776658ba25318e849c560a9b7f"
+}

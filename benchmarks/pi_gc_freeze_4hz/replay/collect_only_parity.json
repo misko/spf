@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "exact_pairs": 80,
+  "warmup_pairs": 8,
+  "measured_pairs": 72,
+  "post_trim_exact_pairs": 8,
+  "exact_resampling_steps": 29,
+  "exact_compared_fields": [
+    "frame",
+    "archive_frame",
+    "radio",
+    "metadata",
+    "features",
+    "inputs",
+    "heads",
+    "north",
+    "output",
+    "pf",
+    "array_aliases",
+    "renderer_source_indices"
+  ],
+  "recorded_runner_sha256": "86848fa9e46d9eb0f313f87e7aab5381be697dafaf0d6a0e17f9ad3c829cfdd8",
+  "archive_manifest_sha256": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2",
+  "generation2_collections_after_warmup": {
+    "collect_only": 1,
+    "freeze": 1
+  },
+  "frozen_objects_before_measurement": {
+    "collect_only": 0,
+    "freeze": 608204
+  },
+  "frozen_objects_after_drain": {
+    "collect_only": 0,
+    "freeze": 607798
+  },
+  "trim": {
+    "collect_only": {
+      "at_ns": 430130407103343,
+      "capture_id": "measured:63",
+      "completed_pairs": 64,
+      "epoch": "measured",
+      "event": "allocator_trim",
+      "frame": 71,
+      "policy_end_ns": 430130407103343,
+      "policy_ns": 911227,
+      "policy_start_ns": 430130406192116,
+      "result": 1,
+      "rss_anon_after_kib": 1840256,
+      "rss_anon_before_kib": 1878864,
+      "trim_begin_ns": 430130406366691,
+      "trim_end_ns": 430130407039527,
+      "trim_ns": 672836
+    },
+    "freeze": {
+      "at_ns": 429907945930055,
+      "capture_id": "measured:63",
+      "completed_pairs": 64,
+      "epoch": "measured",
+      "event": "allocator_trim",
+      "frame": 71,
+      "policy_end_ns": 429907945930055,
+      "policy_ns": 1029523,
+      "policy_start_ns": 429907944900532,
+      "result": 1,
+      "rss_anon_after_kib": 1840816,
+      "rss_anon_before_kib": 1880032,
+      "trim_begin_ns": 429907945077014,
+      "trim_end_ns": 429907945824888,
+      "trim_ns": 747874
+    }
+  },
+  "preservation": {
+    "after_sha256": "b93b0c9ccd475432016db7d72a79b416c918ab8ccfd509847983df4a91ccefc8",
+    "before_sha256": "b93b0c9ccd475432016db7d72a79b416c918ab8ccfd509847983df4a91ccefc8",
+    "exit_code": 0
+  },
+  "hardware_radio_contexts": 0
+}

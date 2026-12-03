@@ -21,3 +21,26 @@ The pipeline overlaps acquisition and inference. Every estimate took more than o
 At processed frame 5,568, generation-2 collection took 388.4 ms with collection alone and 92.6 ms with freezing. The longer pause overlapped the first missed acquisition opportunity. The downstream queue was still full at the next opportunity. Typical output spacing changed little. Each policy ran once, in fixed order, with separate live inputs and different starting temperatures. The lower peak memory with freezing still included 357 MiB of growth after trims. These measurements support a longer endurance test before selecting a deployment policy.
 
 ![Process resident memory, available system memory and anonymous memory after each allocator trim during the 30-minute runs](../benchmarks/pi_gc_freeze_4hz/analysis/memory.png)
+
+## Recorded-data comparison
+
+We replayed the August 7 RO3 recording starting at 01:27:43, preserving its original receiver order, timestamps, headings and antenna mounts. Each pair contains two receivers with two channels and 524,288 complex IQ samples per channel. The control used the DSP implementation from before the beamforming and detrending optimizations and the original copying collector. The candidate used the optimized DSP, no-copy collector, post-warmup GC freeze and periodic allocator trim. Both used the same FP32 step-100,000 weights and the same seed-0 causal PF. Runs were compared within each machine to keep the Torch RNG implementation fixed.
+
+| Same-input check | Coverage | Result |
+|---|---:|---|
+| Kalman, original vs optimized, full recording | 684 pairs, 147 resampling steps | Every detrended IQ array, window beam and statistic, model input, both neural heads, north likelihood, and PF state matched byte for byte. |
+| Pi, original vs optimized, including a copying-collector control | First 80 pairs, 29 resampling steps | Every inference feature, model input and head, north likelihood, particle, weight, resampling index, RNG state, and PF estimate matched at every frame. The first 72 also reproduced the saved pre-optimization Pi outputs. |
+| Pi, no-copy collect-only vs no-copy collect-and-freeze, both at 4 Hz | Same 80 pairs | Both policies produced identical model and PF results through the eight pairs after allocator trim. [Controlled replay](../benchmarks/pi_gc_freeze_4hz/replay/collect_only_parity.json) |
+
+The candidate completed eight Pi pairs after its first allocator trim and ten trims over the complete Kalman sequence. The two archive-only fields `avg_phase_diff` and `iq_power_dbfs` intentionally contain `None` in inference-only snapshots. The FP32 network consumes neither field. On the Pi the original renderer ran at 2 Hz to process every scheduled input and the candidate ran at 4 Hz. Kalman streamed the full recording in order without pacing. Both tests start from recorded IQ. [Pi replay and verifier](../benchmarks/pi_gc_freeze_4hz/replay/README.md) · [Full-record replay and verifier](../benchmarks/pi_gc_freeze_4hz/full_replay/README.md)
+
+### Bearing accuracy against GPS
+
+Receiver 0 used a 180° mount in the historical batch starting at frame 0 and a 0° mount in the raw capture. Receiver 1 used 90° in both. The batch also used cached features and batched model forwards. The table scores the saved seed-0 tracks against the same GPS-derived bearings on all 684 pairs.
+
+| Receiver geometry and pipeline | RMSE | Median absolute error | p90 absolute error |
+|---|---:|---:|---:|
+| Historical batch | 46.88° | 17.09° | 95.60° |
+| Original capture-native pipeline | 121.35° | 124.16° | 172.30° |
+
+Both fresh Kalman tracks also reproduced the previously saved capture-native PF mean and variance on **all 684 frames**, including the difficult interval starting at frame 466. The optimized implementation preserves the original capture-native track, including its large bearing errors on this recording. The replay establishes equivalence for this checkpoint, geometry, seed and recording. [Historical track and GPS verification](../benchmarks/pi_gc_freeze_4hz/full_replay/history/verification.json) · [Recalculation script](../benchmarks/pi_gc_freeze_4hz/full_replay/history/compare.py)

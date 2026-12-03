@@ -1,0 +1,182 @@
+{
+  "architecture": "x86_64",
+  "archive": "rover_2026_08_07_01_27_43_nRX2_bounce_spacing0p043_tag_RO3.zarr.tmp",
+  "arm_metadata": {
+    "optimized": {
+      "architecture": "x86_64",
+      "archive": "rover_2026_08_07_01_27_43_nRX2_bounce_spacing0p043_tag_RO3.zarr.tmp",
+      "arm": "optimized",
+      "capture_theta_in_pis": [
+        0,
+        0.5
+      ],
+      "capture_yaml_sha256": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+      "checkpoint": {
+        "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+        "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f"
+      },
+      "counters": {
+        "numba_detrend": 1368,
+        "resamplings": 147
+      },
+      "dsp": {
+        "segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+        "windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+      },
+      "elapsed_seconds": 87.855,
+      "gc": {
+        "automatic_gc_enabled": true,
+        "collect_after_warmup": true,
+        "objects_frozen": 670034,
+        "objects_frozen_after_cleanup": 0,
+        "trim_after_scored_pairs": [
+          64,
+          128,
+          192,
+          256,
+          320,
+          384,
+          448,
+          512,
+          576,
+          640
+        ],
+        "warmup_pairs": 8
+      },
+      "host": "kalman",
+      "manifest_sha256": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2",
+      "nice": 19,
+      "numba": "0.67.0",
+      "numba_threading_layer": "tbb",
+      "numpy": "2.4.6",
+      "output_trace_sha256": "0efd935dfcb7df45a4c967b76c31ce3bbb647b91bc0b9104773fa671fdee8e04",
+      "pairs": 684,
+      "particle_count": 32768,
+      "python": "3.11.14",
+      "seed": 0,
+      "steering": [
+        [
+          "<c8",
+          [
+            65,
+            2
+          ],
+          "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+        ],
+        [
+          "<c8",
+          [
+            65,
+            2
+          ],
+          "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+        ]
+      ],
+      "torch": "2.13.0+cu130"
+    },
+    "stock": {
+      "architecture": "x86_64",
+      "archive": "rover_2026_08_07_01_27_43_nRX2_bounce_spacing0p043_tag_RO3.zarr.tmp",
+      "arm": "stock",
+      "capture_theta_in_pis": [
+        0,
+        0.5
+      ],
+      "capture_yaml_sha256": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+      "checkpoint": {
+        "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+        "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f"
+      },
+      "counters": {
+        "resamplings": 147
+      },
+      "dsp": {
+        "segmentation.py": "39fb42a1aac083546cbc185ebe308f59c251659efdd125b41ac10f3d690826a5",
+        "windowed_preprocessing.py": "ef6ee060712a95c8467cd8055f9df6d540950f34ea2aba4ece009cc366172a43"
+      },
+      "elapsed_seconds": 149.937,
+      "gc": null,
+      "host": "kalman",
+      "manifest_sha256": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2",
+      "nice": 19,
+      "numba": "0.67.0",
+      "numba_threading_layer": "tbb",
+      "numpy": "2.4.6",
+      "output_trace_sha256": "a7def46cc5cea9c45a993932810be597c7f47870e852f38f8f87d6908dd95d30",
+      "pairs": 684,
+      "particle_count": 32768,
+      "python": "3.11.14",
+      "seed": 0,
+      "steering": [
+        [
+          "<c8",
+          [
+            65,
+            2
+          ],
+          "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+        ],
+        [
+          "<c8",
+          [
+            65,
+            2
+          ],
+          "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+        ]
+      ],
+      "torch": "2.13.0+cu130"
+    }
+  },
+  "capture_theta_in_pis": [
+    0,
+    0.5
+  ],
+  "capture_yaml_sha256": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+  "checkpoint": {
+    "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f"
+  },
+  "host": "kalman",
+  "manifest_sha256": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2",
+  "matching": {
+    "ancestors": 147,
+    "detrended_iq": 684,
+    "estimate": 684,
+    "heads": 684,
+    "model_inputs": 684,
+    "north_likelihoods": 684,
+    "particles_and_weights": 684,
+    "raw_window_features": 684,
+    "rendered": 684,
+    "source": 684
+  },
+  "mismatches": [],
+  "nice": 19,
+  "numba": "0.67.0",
+  "numpy": "2.4.6",
+  "pairs": 684,
+  "particle_count": 32768,
+  "passed": true,
+  "python": "3.11.14",
+  "seed": 0,
+  "steering": [
+    [
+      "<c8",
+      [
+        65,
+        2
+      ],
+      "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+    ],
+    [
+      "<c8",
+      [
+        65,
+        2
+      ],
+      "578c2b1497a4a6713724cf1a10cc0700ebebd99971f3aa290641a2fa7b3945ba"
+    ]
+  ],
+  "torch": "2.13.0+cu130"
+}
