@@ -382,6 +382,38 @@ class ParticleFilter(SPFFilter):
         steps=None,
         progress_bar=False,
     ):
+        return list(
+            self.iter_trajectory(
+                mean=mean,
+                std=std,
+                N=N,
+                noise_std=noise_std,
+                return_particles=return_particles,
+                debug=debug,
+                seed=seed,
+                steps=steps,
+                progress_bar=progress_bar,
+            )
+        )
+
+    def iter_trajectory(
+        self,
+        mean,
+        std,
+        N=128,
+        noise_std=None,
+        return_particles=False,
+        debug=False,
+        seed=0,
+        steps=None,
+        progress_bar=False,
+        *,
+        indices=None,
+    ):
+        """Yield estimates in observation order with one persistent filter state."""
+        if indices is not None and steps is not None:
+            raise ValueError("specify either steps or indices")
+
         self.generator = torch.Generator()
         self.generator.manual_seed(seed)
         # Resampling needs its own stream. Before this existed it read numpy's
@@ -393,15 +425,11 @@ class ParticleFilter(SPFFilter):
         self.fix_particles()
         self.weights = torch.ones((N,), dtype=torch.float64) / N
         # self.weights = torch.ones((N,), dtype=torch.float32) / N
-        monitor = lambda x: x
+        if indices is None:
+            indices = range(len(self.ds) if steps is None else steps)
         if progress_bar:
-            monitor = tqdm.tqdm
-
-        if steps is None:
-            steps = len(self.ds)
-
-        trajectory = []
-        for idx in monitor(list(range(len(self.ds) if steps is None else steps))):
+            indices = tqdm.tqdm(indices)
+        for idx in indices:
             self.predict(
                 dt=1.0,
                 noise_std=noise_std,
@@ -425,12 +453,12 @@ class ParticleFilter(SPFFilter):
             else:
                 mu, var = estimate(self.particles, self.weights)
 
-            trajectory.append({"var": var, "mu": mu})
+            result = {"var": var, "mu": mu}
             if return_particles:
-                trajectory[-1]["particles"] = self.particles.clone()
+                result["particles"] = self.particles.clone()
             if debug:
-                trajectory[-1]["observation"] = self.observation(idx)
-        return trajectory
+                result["observation"] = self.observation(idx)
+            yield result
 
 
 # @torch.jit.script

@@ -1,0 +1,11 @@
+--- collector/live.sh
++++ collector/live.sh
+@@ -30,7 +30,7 @@
+ 
+ status=0
+ while IFS=$'\t' read -r round mode label; do
+-    if ONEBLOCK_RUNNER="$job/collector/run_live.py" bash pi/case.sh "$label" pf 80 8 plain \
++    if ONEBLOCK_RUNNER="$job/collector/run_live.py" bash pi/case.sh "$label" pf 7200 8 plain \
+         --snapshot-mode inference --collector-mode "$mode"; then
+         printf '%s\t%s\t%s\t0\n' "$round" "$mode" "$label"
+     else

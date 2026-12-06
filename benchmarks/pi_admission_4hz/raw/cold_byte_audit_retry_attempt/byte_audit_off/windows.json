@@ -1,0 +1,25 @@
+[
+  {
+    "epoch": "warmup",
+    "start_ns": 260193509950922,
+    "end_ns": 260195265160292,
+    "clock_closed_ns": 260195265171866,
+    "drained_ns": null,
+    "drain_ns": null,
+    "opportunity_count": 8,
+    "admitted": 2,
+    "busy": 6,
+    "expired": 0,
+    "expired_ready": 0,
+    "claimed": 1,
+    "completed": 1,
+    "receiver_calls": [
+      2,
+      2
+    ],
+    "error": "TimeoutError('Accepted captures did not drain in window warmup')",
+    "pending_capture_id": "warmup:7",
+    "pending_state": "ready",
+    "processing_capture_id": null
+  }
+]

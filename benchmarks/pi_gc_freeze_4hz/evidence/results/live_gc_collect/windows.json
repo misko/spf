@@ -1,0 +1,70 @@
+[
+  {
+    "epoch": "warmup",
+    "start_ns": 421335438235651,
+    "end_ns": 421353688476981,
+    "clock_closed_ns": 421353688491555,
+    "drained_ns": 421354035299943,
+    "drain_ns": 346822962,
+    "opportunity_count": 74,
+    "admitted": 8,
+    "busy": 1,
+    "expired": 1,
+    "expired_ready": 0,
+    "claimed": 8,
+    "completed": 8,
+    "receiver_calls": [
+      8,
+      8
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null,
+    "downstream_count": 0,
+    "downstream_head_id": null,
+    "downstream_head_state": null,
+    "downstream_capacity": 2,
+    "downstream_full": 64,
+    "deliberate_skip": 0,
+    "allocator_trim": {
+      "interval_completed_pairs": 64,
+      "calls": 0,
+      "max_policy_ns": 0
+    }
+  },
+  {
+    "epoch": "measured",
+    "start_ns": 421354436821040,
+    "end_ns": 423154436821040,
+    "clock_closed_ns": 423154436918712,
+    "drained_ns": 423154544277903,
+    "drain_ns": 107456863,
+    "opportunity_count": 7200,
+    "admitted": 7198,
+    "busy": 1,
+    "expired": 0,
+    "expired_ready": 0,
+    "claimed": 7198,
+    "completed": 7198,
+    "receiver_calls": [
+      7198,
+      7198
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null,
+    "downstream_count": 0,
+    "downstream_head_id": null,
+    "downstream_head_state": null,
+    "downstream_capacity": 2,
+    "downstream_full": 1,
+    "deliberate_skip": 0,
+    "allocator_trim": {
+      "interval_completed_pairs": 64,
+      "calls": 112,
+      "max_policy_ns": 21944282
+    }
+  }
+]

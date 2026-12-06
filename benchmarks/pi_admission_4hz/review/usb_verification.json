@@ -1,0 +1,664 @@
+{
+  "audits": {
+    "off": {
+      "admitted_pairs": 8,
+      "excluded_device_observations": {},
+      "full_process_observed_bytes": 134309625,
+      "observer_end_ns": 260324238640445,
+      "observer_start_ns": 260290809330935,
+      "radios": {
+        "1040007c4a94000211000b009186843ef2": {
+          "accepted_capture_calls": {
+            "measured:0": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:10": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:12": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:14": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:2": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:4": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:6": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:8": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            }
+          },
+          "calls": {
+            "reap_ndelay": 609,
+            "submit": 609
+          },
+          "errors": {},
+          "full_process": {
+            "by_transfer_and_direction": {
+              "bulk_in": 67147914,
+              "bulk_out": 6695,
+              "control_in": 188,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 609,
+            "total_bytes": 67154797
+          },
+          "logical_iq_bytes": 33554432,
+          "scored_and_drain": {
+            "by_transfer_and_direction": {
+              "bulk_in": 33555096,
+              "bulk_out": 2112,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 216,
+            "total_bytes": 33557208
+          },
+          "scored_and_drain_outside_capture_calls_bytes": 0
+        },
+        "104000bac4950008230026001b440a003a": {
+          "accepted_capture_calls": {
+            "measured:0": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:10": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:12": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:14": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:2": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:4": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:6": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:8": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            }
+          },
+          "calls": {
+            "reap_ndelay": 609,
+            "submit": 609
+          },
+          "errors": {},
+          "full_process": {
+            "by_transfer_and_direction": {
+              "bulk_in": 67147945,
+              "bulk_out": 6695,
+              "control_in": 188,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 609,
+            "total_bytes": 67154828
+          },
+          "logical_iq_bytes": 33554432,
+          "scored_and_drain": {
+            "by_transfer_and_direction": {
+              "bulk_in": 33555112,
+              "bulk_out": 2112,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 216,
+            "total_bytes": 33557224
+          },
+          "scored_and_drain_outside_capture_calls_bytes": 0
+        }
+      },
+      "scored_and_drain_end_ns": 260321512047226,
+      "scored_and_drain_observed_bytes": 67114432,
+      "scored_and_drain_start_ns": 260317382036449
+    },
+    "on": {
+      "admitted_pairs": 8,
+      "excluded_device_observations": {},
+      "full_process_observed_bytes": 134309625,
+      "observer_end_ns": 260359498572145,
+      "observer_start_ns": 260325262879621,
+      "radios": {
+        "1040007c4a94000211000b009186843ef2": {
+          "accepted_capture_calls": {
+            "measured:0": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:10": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:12": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:14": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:2": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:4": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:6": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            },
+            "measured:8": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194387,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194651
+            }
+          },
+          "calls": {
+            "reap_ndelay": 609,
+            "submit": 609
+          },
+          "errors": {},
+          "full_process": {
+            "by_transfer_and_direction": {
+              "bulk_in": 67147914,
+              "bulk_out": 6695,
+              "control_in": 188,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 609,
+            "total_bytes": 67154797
+          },
+          "logical_iq_bytes": 33554432,
+          "scored_and_drain": {
+            "by_transfer_and_direction": {
+              "bulk_in": 33555096,
+              "bulk_out": 2112,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 216,
+            "total_bytes": 33557208
+          },
+          "scored_and_drain_outside_capture_calls_bytes": 0
+        },
+        "104000bac4950008230026001b440a003a": {
+          "accepted_capture_calls": {
+            "measured:0": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:10": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:12": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:14": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:2": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:4": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:6": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            },
+            "measured:8": {
+              "by_transfer_and_direction": {
+                "bulk_in": 4194389,
+                "bulk_out": 264,
+                "control_out": 0
+              },
+              "bytes_from_nonzero_status": 0,
+              "completed_transfers": 27,
+              "total_bytes": 4194653
+            }
+          },
+          "calls": {
+            "reap_ndelay": 609,
+            "submit": 609
+          },
+          "errors": {},
+          "full_process": {
+            "by_transfer_and_direction": {
+              "bulk_in": 67147945,
+              "bulk_out": 6695,
+              "control_in": 188,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 609,
+            "total_bytes": 67154828
+          },
+          "logical_iq_bytes": 33554432,
+          "scored_and_drain": {
+            "by_transfer_and_direction": {
+              "bulk_in": 33555112,
+              "bulk_out": 2112,
+              "control_out": 0
+            },
+            "bytes_from_nonzero_status": 0,
+            "completed_transfers": 216,
+            "total_bytes": 33557224
+          },
+          "scored_and_drain_outside_capture_calls_bytes": 0
+        }
+      },
+      "scored_and_drain_end_ns": 260356234841862,
+      "scored_and_drain_observed_bytes": 67114432,
+      "scored_and_drain_start_ns": 260352051185962
+    }
+  },
+  "devices": {
+    "1040007c4a94000211000b009186843ef2": {
+      "endpoints": {
+        "1-1:1.0/82": {
+          "direction": "in",
+          "type": "Interrupt",
+          "wMaxPacketSize": "0008"
+        },
+        "1-1:1.1/01": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.1/81": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.2/02": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.2/83": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.3/85": {
+          "direction": "in",
+          "type": "Interrupt",
+          "wMaxPacketSize": "000a"
+        },
+        "1-1:1.4/03": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.4/84": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/04": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/05": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/06": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/86": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/87": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.5/88": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.6/07": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "1-1:1.6/89": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        }
+      },
+      "interface": 5,
+      "sysfs": "/sys/devices/platform/axi/1000120000.pcie/1f00200000.usb/xhci-hcd.0/usb1/1-1",
+      "uri": "usb:1.8.5",
+      "usbfs": "/dev/bus/usb/001/008"
+    },
+    "104000bac4950008230026001b440a003a": {
+      "endpoints": {
+        "3-1:1.0/82": {
+          "direction": "in",
+          "type": "Interrupt",
+          "wMaxPacketSize": "0008"
+        },
+        "3-1:1.1/01": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.1/81": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.2/02": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.2/83": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.3/85": {
+          "direction": "in",
+          "type": "Interrupt",
+          "wMaxPacketSize": "000a"
+        },
+        "3-1:1.4/03": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.4/84": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/04": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/05": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/06": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/86": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/87": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.5/88": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.6/07": {
+          "direction": "out",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        },
+        "3-1:1.6/89": {
+          "direction": "in",
+          "type": "Bulk",
+          "wMaxPacketSize": "0200"
+        }
+      },
+      "interface": 5,
+      "sysfs": "/sys/devices/platform/axi/1000120000.pcie/1f00300000.usb/xhci-hcd.1/usb3/3-1",
+      "uri": "usb:3.4.5",
+      "usbfs": "/dev/bus/usb/003/004"
+    }
+  },
+  "qualification": {
+    "1040007c4a94000211000b009186843ef2": {
+      "successful_reaps": 1471,
+      "successful_submits": 1471
+    },
+    "104000bac4950008230026001b440a003a": {
+      "successful_reaps": 1471,
+      "successful_submits": 1471
+    }
+  }
+}

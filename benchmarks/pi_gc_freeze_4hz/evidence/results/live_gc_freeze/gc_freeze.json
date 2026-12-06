@@ -1,0 +1,221 @@
+{
+  "mode": "freeze",
+  "clock": "time.monotonic_ns",
+  "thread_clock": "time.thread_time_ns",
+  "main_native_tid": 88581,
+  "warmup": {
+    "completed": 8,
+    "start_ns": 423166823850594,
+    "drained_ns": 423185173202415,
+    "clock_closed_ns": 423184824124041,
+    "closed_ns": 423185173272155
+  },
+  "normalization": {
+    "start_ns": 423185173446544,
+    "stop_ns": 423185575758023,
+    "collected": 91886
+  },
+  "before_collect": {
+    "at_ns": 423185173276526,
+    "count": [
+      148,
+      7,
+      27
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2064,
+        "collected": 71818,
+        "uncollectable": 0
+      },
+      {
+        "collections": 187,
+        "collected": 133473,
+        "uncollectable": 0
+      },
+      {
+        "collections": 10,
+        "collected": 157798,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 789632,
+      "VmRSS": 782864,
+      "RssAnon": 583696
+    }
+  },
+  "freeze": {
+    "start_ns": 423185575765986,
+    "stop_ns": 423185575770393
+  },
+  "before_measured": {
+    "at_ns": 423185575883726,
+    "count": [
+      51,
+      0,
+      0
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2064,
+        "collected": 71818,
+        "uncollectable": 0
+      },
+      {
+        "collections": 187,
+        "collected": 133473,
+        "uncollectable": 0
+      },
+      {
+        "collections": 11,
+        "collected": 249684,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 578679,
+    "memory_kib": {
+      "VmHWM": 789632,
+      "VmRSS": 782864,
+      "RssAnon": 583696
+    }
+  },
+  "attached_ns": 423185613345698,
+  "measured": {
+    "completed": 7200,
+    "start_ns": 423185613354587,
+    "drained_ns": 424985718651283,
+    "clock_closed_ns": 424985616045241,
+    "closed_ns": 424985718722450
+  },
+  "detached_ns": 424985718730431,
+  "after_measured": {
+    "at_ns": 424985718731450,
+    "count": [
+      170,
+      9,
+      0
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2623,
+        "collected": 120545,
+        "uncollectable": 0
+      },
+      {
+        "collections": 237,
+        "collected": 146659,
+        "uncollectable": 0
+      },
+      {
+        "collections": 13,
+        "collected": 250678,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 578216,
+    "memory_kib": {
+      "VmHWM": 1685120,
+      "VmRSS": 1416960,
+      "RssAnon": 1217792
+    }
+  },
+  "unfreeze": {
+    "start_ns": 424985755987440,
+    "stop_ns": 424985755990866
+  },
+  "after_cleanup": {
+    "at_ns": 424985755993347,
+    "count": [
+      172,
+      9,
+      0
+    ],
+    "threshold": [
+      700,
+      10,
+      10
+    ],
+    "stats": [
+      {
+        "collections": 2623,
+        "collected": 120545,
+        "uncollectable": 0
+      },
+      {
+        "collections": 237,
+        "collected": 146659,
+        "uncollectable": 0
+      },
+      {
+        "collections": 13,
+        "collected": 250678,
+        "uncollectable": 0
+      }
+    ],
+    "enabled": true,
+    "freeze_count": 0,
+    "memory_kib": {
+      "VmHWM": 1685120,
+      "VmRSS": 1416960,
+      "RssAnon": 1217792
+    }
+  },
+  "generation2": {
+    "capacity": 1024,
+    "started": 2,
+    "stopped": 2,
+    "fields": [
+      "start_ns",
+      "stop_ns",
+      "start_thread_cpu_ns",
+      "stop_thread_cpu_ns",
+      "native_tid",
+      "stop_native_tid",
+      "collected",
+      "uncollectable"
+    ],
+    "records": [
+      [
+        424575918308926,
+        424576010897354,
+        290689418825,
+        290782013695,
+        88581,
+        88581,
+        713,
+        0
+      ],
+      [
+        424959914615126,
+        424960031863356,
+        371293993427,
+        371410947020,
+        88581,
+        88581,
+        281,
+        0
+      ]
+    ]
+  },
+  "run_succeeded": true
+}

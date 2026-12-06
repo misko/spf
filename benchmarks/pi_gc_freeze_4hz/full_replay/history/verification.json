@@ -1,0 +1,97 @@
+{
+  "recording": "rover_20260807_012743_c94d6e7c",
+  "frames": 684,
+  "seed": 0,
+  "historical_inputs": {
+    "batch": {
+      "file": "pf/rover_20260807_012743_c94d6e7c.reference.npz",
+      "sha256": "db210294cf9881da436360410ef03898f1d601f36ba5f86b3ba652e86265565c"
+    },
+    "capture_track": {
+      "file": "pf/capture_native_full_hard/rover_20260807_012743_c94d6e7c.comparison.npz",
+      "sha256": "0c12805be9a8bc56bab50f5f355a51926a13059f728c5f58cfeb1e004cb2c36a"
+    },
+    "capture_outputs": {
+      "file": "capture_native/full/rover_20260807_012743_c94d6e7c.npz",
+      "sha256": "859791282aee8ae110c0c17927ec4a7924ba97402f585f912be5feebd29128c2"
+    },
+    "merged_live_outputs": {
+      "file": "replay/full_hard/rover_20260807_012743_c94d6e7c.npz",
+      "sha256": "cb3b0be6dc5ef081af0fb4137753c8145fe9545a6e54241df957b87c3aacd4ec"
+    }
+  },
+  "historical_gps_scores": {
+    "truth_array_sha256": "d934f36a067efab0244352f321c9bdcce27e4cadd7153536a8fe975653f80996",
+    "scoring_clock_array_sha256": "0a5e2f37f16cf69119438d2190c1e7d2e810c39a0e6e342d523b3ba7445b4815",
+    "batch": {
+      "theta_in_pis": [
+        1.0,
+        0.5
+      ],
+      "scores": {
+        "rmse_deg": 46.8829230590609,
+        "median_absolute_error_deg": 17.0919249355543,
+        "p90_absolute_error_deg": 95.59809639309361
+      }
+    },
+    "capture_native": {
+      "theta_in_pis": [
+        0,
+        0.5
+      ],
+      "scores": {
+        "rmse_deg": 121.34701803707168,
+        "median_absolute_error_deg": 124.16041606999711,
+        "p90_absolute_error_deg": 172.3002549368723
+      }
+    }
+  },
+  "fresh_vs_saved_capture_native": {
+    "stock": {
+      "trace": "stock.jsonl.gz",
+      "trace_sha256": "a7def46cc5cea9c45a993932810be597c7f47870e852f38f8f87d6908dd95d30",
+      "runtime": {
+        "architecture": "x86_64",
+        "python": "3.11.14",
+        "numpy": "2.4.6",
+        "numba": "0.67.0",
+        "torch": "2.13.0+cu130",
+        "nice": 19
+      },
+      "matching_frames": {
+        "source_indices": 684,
+        "source_iq": 684,
+        "paired_craft_head": 684,
+        "unrotated_single_head_control": 684,
+        "north_outputs": 684,
+        "pf_mean": 684,
+        "pf_variance": 684
+      },
+      "first_difference_by_group": {},
+      "first_difference": null
+    },
+    "optimized": {
+      "trace": "optimized.jsonl.gz",
+      "trace_sha256": "0efd935dfcb7df45a4c967b76c31ce3bbb647b91bc0b9104773fa671fdee8e04",
+      "runtime": {
+        "architecture": "x86_64",
+        "python": "3.11.14",
+        "numpy": "2.4.6",
+        "numba": "0.67.0",
+        "torch": "2.13.0+cu130",
+        "nice": 19
+      },
+      "matching_frames": {
+        "source_indices": 684,
+        "source_iq": 684,
+        "paired_craft_head": 684,
+        "unrotated_single_head_control": 684,
+        "north_outputs": 684,
+        "pf_mean": 684,
+        "pf_variance": 684
+      },
+      "first_difference_by_group": {},
+      "first_difference": null
+    }
+  }
+}

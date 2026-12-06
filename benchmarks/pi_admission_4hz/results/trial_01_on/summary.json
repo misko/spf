@@ -1,0 +1,389 @@
+{
+  "counts": {
+    "warmup": 8,
+    "completed": 64,
+    "error": 0
+  },
+  "forwards": 72,
+  "opportunity_hz": 4.0,
+  "measured_window_seconds": 32.0,
+  "accepted_captures_per_window_second": 2.0,
+  "processed_pairs_per_window_second": 2.0,
+  "estimates_within_window": 63,
+  "estimates_after_window": 1,
+  "capture_completion_hz": 2.0005296334249993,
+  "bearing_completion_hz": 2.000376404668177,
+  "bearing_gaps_over_period": 63,
+  "pending_capacity": 1,
+  "processing_capacity": 1,
+  "overlap_archive": true,
+  "measured_max_ready_wait_ns": 250000000,
+  "audit_features": false,
+  "pair_poll_ms": 2.0,
+  "measured_window": {
+    "epoch": "measured",
+    "start_ns": 260420174957221,
+    "end_ns": 260452174957221,
+    "clock_closed_ns": 260452175080733,
+    "drained_ns": 260452357988615,
+    "drain_ns": 183031394,
+    "opportunity_count": 128,
+    "admitted": 64,
+    "busy": 64,
+    "expired": 0,
+    "expired_ready": 0,
+    "claimed": 64,
+    "completed": 64,
+    "receiver_calls": [
+      64,
+      64
+    ],
+    "error": null,
+    "pending_capture_id": null,
+    "pending_state": null,
+    "processing_capture_id": null
+  },
+  "capture_timeout_ns": 8000000000,
+  "drain_timeout_ns": 12000000000,
+  "samples_per_channel": 524288,
+  "timing": {
+    "acquisition_ms": {
+      "min": 425.815872,
+      "p50": 442.722391,
+      "p95": 454.97181005,
+      "p99": 459.81385626,
+      "max": 461.887059
+    },
+    "capture_wait_ms": {
+      "min": 219.571255,
+      "p50": 271.827988,
+      "p95": 296.45201569999995,
+      "p99": 363.74188457999963,
+      "max": 458.569632
+    },
+    "capture_ready_to_render_ms": {
+      "min": 2.177483,
+      "p50": 2.2224275000000002,
+      "p95": 3.1871718499999986,
+      "p99": 3.4738750999999994,
+      "max": 3.581057
+    },
+    "render_record_ms": {
+      "min": 185.281309,
+      "p50": 193.309628,
+      "p95": 198.15810575,
+      "p99": 217.47283023999992,
+      "max": 233.461948
+    },
+    "claim_to_bearing_ms": {
+      "min": 218.779698,
+      "p50": 227.92712,
+      "p95": 238.1629653,
+      "p99": 252.1518416899999,
+      "max": 272.017655
+    },
+    "capture_ready_to_claim_ms": {
+      "min": 0.021945,
+      "p50": 0.027407,
+      "p95": 0.034531299999999994,
+      "p99": 0.03906607999999998,
+      "max": 0.043907
+    },
+    "render_to_pair_ready_ms": {
+      "min": 134.011169,
+      "p50": 136.278318,
+      "p95": 142.6927399,
+      "p99": 145.40123154,
+      "max": 147.946269
+    },
+    "render_to_bearing_ms": {
+      "min": 215.50327,
+      "p50": 225.72133200000002,
+      "p95": 235.77944879999998,
+      "p99": 249.97617527999992,
+      "max": 269.84445
+    },
+    "dispatch_to_archive_done_ms": {
+      "min": 621.631836,
+      "p50": 638.7349655,
+      "p95": 653.93346405,
+      "p99": 668.14827425,
+      "max": 682.636778
+    },
+    "archive_join_wait_ms": {
+      "min": 0.047945,
+      "p50": 0.0505095,
+      "p95": 0.05866389999999996,
+      "p99": 7.254449209999951,
+      "max": 19.459271
+    },
+    "nn_archive_overlap_ms": {
+      "min": 44.403469,
+      "p50": 55.460170500000004,
+      "p95": 59.705249499999994,
+      "p99": 66.53170791999996,
+      "max": 76.54771
+    },
+    "wrapper_ms": {
+      "min": 75.182172,
+      "p50": 84.481029,
+      "p95": 89.83453139999999,
+      "p99": 97.87485212999998,
+      "max": 103.44654
+    },
+    "pf_update_estimate_ms": {
+      "min": 2.758854,
+      "p50": 3.3799835,
+      "p95": 7.2371741999999974,
+      "p99": 11.974922329999977,
+      "max": 17.791529
+    },
+    "elapsed_ms": {
+      "min": 648.581777,
+      "p50": 670.9723265,
+      "p95": 688.0372338,
+      "p99": 702.1030942499999,
+      "max": 721.401207
+    },
+    "schedule_to_bearing_ms": {
+      "min": 650.300255,
+      "p50": 675.1792499999999,
+      "p95": 690.8015158500001,
+      "p99": 705.1959467999999,
+      "max": 721.4976
+    },
+    "refill_skew_ms": {
+      "min": 0.439185,
+      "p50": 10.3529505,
+      "p95": 12.384528199999997,
+      "p99": 13.08604504,
+      "max": 13.237933
+    },
+    "oldest_host_refill_to_bearing_ms": {
+      "min": 397.502893,
+      "p50": 420.4819245,
+      "p95": 437.19857385,
+      "p99": 451.2222438799999,
+      "max": 469.677101
+    },
+    "dispatch_delay_ms": {
+      "min": 0.096393,
+      "p50": 5.0724815,
+      "p95": 5.09410515,
+      "p99": 5.10086688,
+      "max": 5.100882
+    },
+    "overlapped_service_ms": {
+      "min": 425.815872,
+      "p50": 442.722391,
+      "p95": 454.97181005,
+      "p99": 459.81385626,
+      "max": 461.887059
+    },
+    "capture_completion_gap_ms": {
+      "min": 462.20743,
+      "p50": 500.016025,
+      "p95": 519.2754398,
+      "p99": 527.7645195800001,
+      "max": 534.167378
+    },
+    "bearing_completion_gap_ms": {
+      "min": 454.678295,
+      "p50": 499.818969,
+      "p95": 526.76179,
+      "p99": 540.0571023,
+      "max": 550.610702
+    }
+  },
+  "deadline_met": 0,
+  "late_by_period_at_dispatch": 0,
+  "estimated_transport_iq_bytes": 536870912,
+  "hardware_sample_timing_valid": false,
+  "hardware_sample_drops": null,
+  "unique_iq_pairs": 64,
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "nice": 19,
+  "numba_threads": 2,
+  "numba_threading_layer": "omp",
+  "aten_cpu_capability_environment": null,
+  "torch_cpu_capability": "DEFAULT",
+  "peak_rss_kib": 1226384,
+  "pf": {
+    "particles": 32768,
+    "seed": 0,
+    "dt_per_accepted_observation": 1.0,
+    "noise_std": [
+      0.075,
+      0.001
+    ],
+    "timing": "performance only, no physical time calibration",
+    "trajectory_steps": 72
+  },
+  "queue": {
+    "transport": "thread",
+    "class": "queue_adapter.InProcessQueue",
+    "implementation": "queue.Queue",
+    "process_id": 54252,
+    "queue_owner_pid": 54252
+  },
+  "radio_readback_verified": true,
+  "host_start": {
+    "temperature_c": 44.65,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      0.5927734375,
+      0.76513671875,
+      0.59130859375
+    ]
+  },
+  "host_end": {
+    "temperature_c": 57.3,
+    "throttled": "throttled=0xe0000",
+    "load_average": [
+      2.4365234375,
+      1.19921875,
+      0.748046875
+    ]
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "resolved_spf_init": "/home/pi/spf-benchmark/2026_11_29_dsp_promotion/promoted/spf/__init__.py",
+  "verified_input_sha256": {
+    "config.yml": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f",
+    "checkpoint_e1_s100000.pth": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "capture.yaml": "92fcd62fcbb6f4f1ae9ef88936358b1c8979909a934529d90dd1f04c45151b72",
+    "segmentation.py": "516f0ad604ccc8d4091fe0a122aeb8d2dfc60e97d54f93af19c74e1fc7b74117",
+    "windowed_preprocessing.py": "72631e543b295830c61602ad38fccca6b58f6cfda011e05eff843be87cb3affe"
+  },
+  "archive": {
+    "verified_iq_arrays": 144,
+    "geometry": [
+      {
+        "shape": [
+          136,
+          2,
+          524288
+        ],
+        "chunks": [
+          1,
+          2,
+          262144
+        ],
+        "dtype": "<c8",
+        "compressor": {
+          "id": "blosc",
+          "cname": "zstd",
+          "clevel": 1,
+          "shuffle": 2,
+          "blocksize": 0
+        }
+      },
+      {
+        "shape": [
+          136,
+          2,
+          524288
+        ],
+        "chunks": [
+          1,
+          2,
+          262144
+        ],
+        "dtype": "<c8",
+        "compressor": {
+          "id": "blosc",
+          "cname": "zstd",
+          "clevel": 1,
+          "shuffle": 2,
+          "blocksize": 0
+        }
+      }
+    ],
+    "logical_bytes": 137438953472,
+    "allocated_bytes": 356515840,
+    "capacity_per_receiver": 136,
+    "written_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "unwritten_tail_timestamp_fill_verified": true,
+    "size_policy": "Retain initial Zarr shape and LMDB allocation without explicit resize"
+  },
+  "verified_recorded_iq_arrays": 144,
+  "recorded_and_verified": true
+}

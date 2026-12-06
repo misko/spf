@@ -1,5 +1,7 @@
 # SPF (Signal Processing Fun)
 
+For paired FP32 bearing inference on a Raspberry Pi 5, use the same command with a recorded ROVER session or two live Pluto+ receivers. [Pi inference and recorded replay](docs/pi_inference.md)
+
 ## Youtube explanation
 
 [Overview](https://www.youtube.com/watch?v=vj99KvB2AcA)

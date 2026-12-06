@@ -74,9 +74,8 @@ class PFSingleThetaDualRadioNN(ParticleFilter):
             ),
         )
 
-    def trajectory(self, **kwargs):
-        trajectory = super().trajectory(**kwargs)
-        for x in trajectory:
+    def iter_trajectory(self, **kwargs):
+        for x in super().iter_trajectory(**kwargs):
             x["craft_theta"] = x["mu"][0]
             x["P_theta"] = x["var"][0]
-        return trajectory
+            yield x

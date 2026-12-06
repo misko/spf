@@ -1,0 +1,99 @@
+{
+  "altered_mount_control": {
+    "altered_capture_sha256": "54887ca30d6f3cffb6b466234b7e95b1b7f7063ebd850636b49ca9e33aea1d5b",
+    "altered_theta_in_pis": 1,
+    "frame": 0,
+    "message": "archived rx_theta_in_pis disagrees with capture geometry",
+    "receiver": 0,
+    "reference_theta_in_pis": 0,
+    "rejected": true
+  },
+  "comparison": {
+    "first_mismatch": null,
+    "first_mismatch_by_field": {},
+    "full_rendered_record": {
+      "differing_frames": 128,
+      "first_mismatch": 0
+    },
+    "historical_batch_pf_control": {
+      "differing_frames": {
+        "pf_mean": 128,
+        "pf_variance": 128
+      },
+      "first_mismatch_by_field": {
+        "pf_mean": 0,
+        "pf_variance": 0
+      }
+    },
+    "matching_frames": {
+      "capture_geometry": 128,
+      "capture_headings_in_pis": 128,
+      "model_inputs": 128,
+      "north_likelihoods": 128,
+      "paired_head": 128,
+      "particles_and_weights": 128,
+      "pf_mean": 128,
+      "pf_variance": 128,
+      "rendered_features": 128,
+      "single_head": 128,
+      "source_indices": 128,
+      "source_iq": 128,
+      "source_metadata": 128,
+      "source_timestamps": 128
+    },
+    "passed": true
+  },
+  "historical_inputs": {
+    "capture_outputs": {
+      "file": "capture_native/rover_20260807_011515_34affb13.npz",
+      "sha256": "8b0058d1807a82ca8bc7b8043e69528dfafbdb79a37a01b867aa8fadf7862c6c"
+    },
+    "capture_pf": {
+      "file": "pf/capture_native/rover_20260807_011515_34affb13.comparison.npz",
+      "sha256": "681fbedd1cfbedce649548d3e479662861a3a4cbaa04362644292da3ec14c2ae"
+    },
+    "merged_outputs": {
+      "file": "replay/rover_20260807_011515_34affb13.npz",
+      "sha256": "fabe8333e5489f48a40f6fede13a88e9b319e422a0255df8ddda51f64481ab00"
+    }
+  },
+  "model": {
+    "checkpoint": "8cc9e0e398ee3cc1f01202e27888ba0ef8be684ac8d079e94983186d99c31564",
+    "config": "c15bb160218b80c73a653cc7852e578006353a8f770b907e94c0e20b9c15515f"
+  },
+  "pairs": 128,
+  "production_entry_point": "python -m spf.pi_inference replay --audit",
+  "production_trace_sha256": "9679bd07a101cc7c6ef924bd169c3c1f8370baccd274f914dfa1dc436ac3615e",
+  "projection_sha256": "99cd0103c758e5537bb3f4ed6e5d339c27b833be87260b74cb1a4548f4ce133e",
+  "recording": "rover_20260807_011515_34affb13",
+  "runtime": {
+    "architecture": "x86_64",
+    "host": "kalman",
+    "nice": 19,
+    "numba": "0.67.0",
+    "numpy": "2.4.6",
+    "python": "3.11.14",
+    "torch": "2.13.0+cu130"
+  },
+  "seed": 0,
+  "source": {
+    "archive": "rover_2026_08_07_01_15_15_nRX2_bounce_spacing0p035_tag_RO1.zarr",
+    "capture_config_sha256": "0c29f1ad3240d92f07524ad6b3df7084eb2f1987d9c9885b9b5531426bf0df4c",
+    "geometry": [
+      {
+        "rx_bandwidth": 3000000.0,
+        "rx_lo": 5840000000.0,
+        "rx_spacing": 0.035,
+        "rx_theta_in_pis": 0.0
+      },
+      {
+        "rx_bandwidth": 3000000.0,
+        "rx_lo": 5840000000.0,
+        "rx_spacing": 0.035,
+        "rx_theta_in_pis": 0.5
+      }
+    ]
+  },
+  "stock_resamplings": 44,
+  "stock_trace_sha256": "5ca9f4004b13065c83b2a6067bdafabf05405a9f0dfc0f6e13ee8c32b8e67118"
+}
